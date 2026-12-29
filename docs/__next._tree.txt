@@ -1,0 +1,3 @@
+:HL["/KSA-Lookup-Beta/_next/static/chunks/1jae00330m0is.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"X_qJ7SfyOdbYenzk2zS_Q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,47 @@
+{
+ "updated": "2026-12-27T00:00:00Z",
+ "source": "Kansas Legislature — watch list",
+ "items": [
+  {
+   "id": "2026-12-27-plate-8115110",
+   "date": "2026-12-27",
+   "title": "New law: license plate frames — warning until Jan 1, 2027",
+   "summary": "K.S.A. 8-15,110 (eff. 7/1/26) bans covering a plate with material, or a frame/object, that affects visibility or legibility. Frames — subsection (a)(2) — get a warning citation until Jan 1, 2027, then an infraction. No Atchison fine on the sheet.",
+   "ksa": [
+    "8-15,110"
+   ],
+   "severity": "watch"
+  },
+  {
+   "id": "2026-12-a",
+   "date": "2026-12-23",
+   "title": "2027 session: bills pre-filed on traffic and criminal law",
+   "summary": "Pre-filed bills are landing ahead of the January gavel. Watch 8-1567 (DUI) and 21-5904 (interference) first.",
+   "ksa": [
+    "8-1567",
+    "21-5904"
+   ],
+   "severity": "watch"
+  },
+  {
+   "id": "2026-12-b",
+   "date": "2026-12-16",
+   "title": "Agency reminder: ordinance renumbering",
+   "summary": "Confirm city section numbers against the current sheet before writing citations; reprints do not renumber.",
+   "ksa": [
+    "8-142"
+   ],
+   "severity": "info"
+  },
+  {
+   "id": "2026-12-c",
+   "date": "2026-12-04",
+   "title": "School-zone speeding add still $10.00",
+   "summary": "The add-on line on the fine sheet is unchanged; the calculator applies it from the toggle.",
+   "ksa": [
+    "8-1558"
+   ],
+   "severity": "info"
+  }
+ ]
+}
