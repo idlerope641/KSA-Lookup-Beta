@@ -1,3 +1,3 @@
-:HL["/KSA-Lookup-Beta/_next/static/chunks/065lpqh5a26fo.css","style"]
+:HL["/KSA-Lookup-Beta/_next/static/chunks/1uakmy7nt5mu4.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"93tIB9guEdNCVC8h7Si7t","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"tySY5dsw273UaU_zxGvCm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
