@@ -1,9 +1,10 @@
 {
-  "id": "2026-12-28b",
+  "id": "b2b169d97551",
   "title": "KSA Lookup",
   "items": [
-    "Cheat sheet now has a collapsible Common 10-codes box with Atchison PD's 10-code list.",
-    "Search is smarter: a loose phrase like \"driving too slow\" returns the closest matches instead of a blank screen.",
-    "Added K.S.A. 8-1561 Minimum speed regulation to the lookup."
+    "Citations tab added between Cheat sheet and News, with a five-field template, automatic offline drafts, searchable history, editing and deletion.",
+    "Citation Storage in Settings: password-encrypted backup export, restore/import, last export date, and persistent-storage request.",
+    "Added K.S.A. 21-5839 (Unlawful acts concerning computers) to Lookup.",
+    "Update popups now appear automatically after each future KSA Lookup release."
   ]
 }
