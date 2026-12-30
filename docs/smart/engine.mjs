@@ -455,7 +455,9 @@ function buildQuery(raw, engine) {
   for (const rawTok of tokens) {
     let tok = rawTok
     let fixed = rawTok
+    let protectedWord = false
     if (TYPO_HINTS[tok]) {
+      if (TYPO_HINTS[tok] === tok) protectedWord = true
       tok = TYPO_HINTS[tok]
       fixed = tok
     }
@@ -463,8 +465,8 @@ function buildQuery(raw, engine) {
     const variants = new Map([[primary, 1]])
     const syns = SYNONYM_BY_STEM.get(primary)
     if (syns) for (const s of syns) if (!variants.has(s)) variants.set(s, 0.55)
-    if (engine.vocabStems.has(primary)) {
-      // exact vocabulary hit
+    if (engine.vocabStems.has(primary) || protectedWord) {
+      // exact vocabulary hit (or an explicitly protected common word)
     } else {
       const cands = fuzzyCandidates(tok, engine.vocabRaw, engine.trigramIndex)
       for (const c of cands) {

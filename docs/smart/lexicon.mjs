@@ -7,7 +7,7 @@
 // inventing statutes: a concept only boosts documents whose verified title,
 // aliases or statutory text already cover that subject.
 
-export const LEXICON_VERSION = 7
+export const LEXICON_VERSION = 9
 
 export const CONTRACTIONS = {
   "ain't": 'is not',
@@ -98,6 +98,7 @@ export const STOPWORDS = new Set([
 // be too permissive to be safe.
 export const TYPO_HINTS = {
   duii: 'dui', dwui: 'dwi', dwi: 'dwi', dwls: 'dws', dws: 'dws', ftas: 'fta',
+  movie: 'movie', movies: 'movie',
   lisence: 'license', licence: 'license', insurence: 'insurance', insurencee: 'insurance',
   suspendd: 'suspended', suspnded: 'suspended', suspsended: 'suspended',
   marijuanna: 'marijuana', marajuana: 'marijuana', marijuanaa: 'marijuana',
@@ -527,7 +528,8 @@ export const CONCEPTS = [
   { id: 'bank_card', phrases: ['stolen credit card', 'used stolen card', 'bank card fraud', 'credit card fraud', 'debit card', 'criminal use of a bank card', 'bank card'] },
   // Violence / public order
   { id: 'battery', phrases: ['battery', 'battery against', 'aggravated battery'], q: ['battery', 'punched', 'punch', 'punched another person', 'someone punched another person', 'hit someone', 'hit him', 'hit her', 'hit me', 'someone hit me', 'hit another', 'struck', 'shoved', 'slapped', 'kicked', 'beat someone', 'beat up', 'pushed someone', 'physically attacked'] },
-  { id: 'assault', phrases: ['assault', 'aggravated assault', 'assault and battery'], q: ['assault', 'threatened', 'threat', 'swung at', 'raised fist', 'tried to hit', 'attempted to hit', 'threatened to hit', 'threatened someone', 'threatened to hit me', 'threat'] },
+  { id: 'assault', phrases: ['assault', 'aggravated assault', 'assault and battery'], q: ['assault', 'swung at', 'raised fist', 'tried to hit', 'attempted to hit', 'threatened to hit', 'threatened someone', 'threatened to hit me'] },
+  { id: 'criminal_threat', phrases: ['criminal threat', 'aggravated criminal threat', 'threat to commit violence', 'threatened to kill', 'threatened to hurt', 'threat of violence', 'threatened violence'], q: ['criminal threat', 'aggravated criminal threat', 'made a threat', 'threatened to kill', 'threatened to hurt', 'threat to kill', 'threat to hurt', 'threatened violence', 'threat of violence', 'threatened someone'] },
   { id: 'disorderly', phrases: ['disorderly conduct', 'disorderly', 'causing a scene', 'fighting', 'fight in public', 'public disturbance', 'yelling at people'] },
   { id: 'pfa', phrases: ['protection order', 'protection from abuse', 'pfa', 'restraining order', 'stalking order', 'violated pfa', 'violation of a protection'] },
   { id: 'lewd', phrases: ['lewd', 'indecent exposure', 'flashing', 'exposed himself', 'public nudity', 'lascivious'] },
@@ -573,7 +575,9 @@ export const CONCEPTS = [
   { id: 'marijuana', phrases: ['marijuana', 'marihuana', 'weed', 'pot', 'thc', 'cannabis', 'possession of marijuana', 'marijuana possession'] },
   { id: 'paraphernalia', phrases: ['paraphernalia', 'drug pipe', 'glass pipe', 'syringe', 'bong', 'possession of drug paraphernalia'] },
   { id: 'hard_drugs', phrases: ['cocaine', 'coke', 'meth', 'methamphetamine', 'crystal meth', 'possession of cocaine', 'possession of meth', 'possession of methamphetamine'] },
-  { id: 'drug_distribution', phrases: ['cultivation', 'distribution of controlled substances', 'distribute controlled substance', 'manufacture controlled substance', 'controlled substances'], q: ['grow weed', 'growing weed', 'grew weed', 'grow marijuana', 'growing marijuana', 'cultivate marijuana', 'cultivation of marijuana', 'grow pot', 'growing pot', 'marijuana plant', 'marijuana plants', 'sold weed', 'selling weed', 'sell weed', 'sold drugs', 'selling drugs', 'sell drugs', 'sold cocaine', 'selling cocaine', 'sold meth', 'selling meth', 'distributed cocaine', 'distributed meth', 'distributed marijuana', 'distributing cocaine', 'distributing meth', 'distributing marijuana', 'drug deal', 'drug dealing', 'dealing drugs', 'drug dealer', 'trafficking drugs', 'trafficking'] },
+  { id: 'drug_distribution', phrases: ['cultivation', 'distribution of controlled substances', 'distribution or possession with intent to distribute', 'possession with intent to distribute', 'distribute controlled substance', 'manufacture controlled substance', 'manufacturing of controlled substances', 'manufacture of controlled substances', 'drug trafficking'], q: ['grow weed', 'growing weed', 'grew weed', 'grow marijuana', 'growing marijuana', 'cultivate marijuana', 'cultivation of marijuana', 'grow pot', 'growing pot', 'marijuana plant', 'marijuana plants', 'sold weed', 'selling weed', 'sell weed', 'sold drugs', 'selling drugs', 'sell drugs', 'sold cocaine', 'selling cocaine', 'sold meth', 'selling meth', 'distributed cocaine', 'distributed meth', 'distributed marijuana', 'distributing cocaine', 'distributing meth', 'distributing marijuana', 'drug deal', 'drug dealing', 'dealing drugs', 'drug dealer', 'trafficking drugs', 'drug trafficking'] },
+  { id: 'human_trafficking', phrases: ['human trafficking', 'aggravated human trafficking', 'sex trafficking', 'labor trafficking', 'trafficking'], q: ['human trafficking', 'aggravated human trafficking', 'sex trafficking', 'labor trafficking', 'trafficking people', 'trafficking persons', 'trafficked', 'trafficking'] },
+  { id: 'prostitution', phrases: ['prostitution', 'selling sexual relations', 'promoting the sale of sexual relations', 'buying sexual relations', 'soliciting prostitution', 'patronizing prostitution', 'pandering', 'pimping', 'prostitute'], q: ['prostitution', 'prostitute', 'soliciting prostitution', 'solicitation of prostitution', 'patronizing prostitution', 'pimping', 'pandering', 'selling sex', 'buying sex', 'sold sex', 'paid for sex'] },
   { id: 'overdose_immunity', phrases: ['overdose', 'seeking medical assistance', 'drug immunity', 'medical assistance overdose', 'not place persons in custody'] },
   // Animals
   { id: 'dog_at_large', phrases: ['dog at large', 'loose dog', 'dog running loose', 'dog running', 'dog off leash', 'stray dog', 'running at large', 'loose dog running'] },

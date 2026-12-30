@@ -1,10 +1,9 @@
 {
-  "id": "b2b169d97551",
+  "id": "ea79b953a8a8",
   "title": "KSA Lookup",
   "items": [
-    "Citations tab added between Cheat sheet and News, with a five-field template, automatic offline drafts, searchable history, editing and deletion.",
-    "Citation Storage in Settings: password-encrypted backup export, restore/import, last export date, and persistent-storage request.",
-    "Added K.S.A. 21-5839 (Unlawful acts concerning computers) to Lookup.",
-    "Update popups now appear automatically after each future KSA Lookup release."
+    "385 missing Kansas enforcement statutes added statewide, including murder, robbery, burglary, drug offenses, under-21 DUI and traffic rules.",
+    "Smart Lookup now finds major offenses by plain language, including human trafficking, prostitution, criminal threat and drug trafficking.",
+    "New coverage audit checks chapters 8, 21, 22 and 41 against official Revisor indexes."
   ]
 }
