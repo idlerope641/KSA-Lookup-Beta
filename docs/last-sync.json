@@ -1,12 +1,16 @@
 {
- "lastSuccessfulSyncAt": "2026-12-30T15:07:02.480Z",
+ "lastSuccessfulSyncAt": "2026-12-31T16:10:04.270Z",
+ "statusGeneratedAt": "2026-12-31T16:11:54.082Z",
  "tracked": 512,
  "fetched": 512,
  "amended": 0,
  "repealed": 0,
- "discovered": 15,
- "contentChanged": false,
- "years": [
-  "2026"
+ "sourcesOk": 8,
+ "sourcesTotal": 12,
+ "sourceWarnings": [
+  "All-agency K.A.R. corpus (117 agencies, rules.ks.gov API): KAR full refresh failed; prior verified data preserved",
+  "K.A.R. Agency 115 (KDWP) regulations: Agency 115 KAR refresh failed; prior verified data preserved",
+  "Kansas Secretary of State — proposed K.A.R. open for comment: HTTP 403",
+  "Kansas Register regulations/notices (rules.ks.gov policy library): HTTP 405 [https://rules.ks.gov/api/policy-library-public/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc]"
  ]
 }

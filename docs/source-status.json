@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-31T16:11:54.082Z",
+ "note": "generatedAt is when this status report was generated, not a data-source sync timestamp. Each source reports its own lastAttemptAt/lastSuccessAt. Failed refreshes keep their previous lastSuccessAt and ok:false.",
+ "overall": {
+  "ok": false,
+  "sourcesTotal": 12,
+  "sourcesOk": 8,
+  "failedSources": [
+   "karFull",
+   "karAgency115",
+   "karMonitorSosProposed",
+   "karMonitorRegister"
+  ],
+  "latestAnySourceSuccessAt": "2026-12-31T16:11:39.161Z",
+  "oldestSourceSuccessAt": "2026-12-31T02:27:41.560Z"
+ },
+ "sources": {
+  "ksaTracked": {
+   "name": "K.S.A. tracked statutes (ksrevisor.gov)",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:54.082Z",
+   "lastSuccessAt": "2026-12-31T16:10:04.270Z",
+   "detail": "512/512 tracked sections fetched",
+   "error": ""
+  },
+  "ksaFull": {
+   "name": "Complete K.S.A. corpus (89 chapters, official Revisor pages)",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:10:06.793Z",
+   "lastSuccessAt": "2026-12-31T16:10:06.793Z",
+   "detail": "89/89 chapters complete; 45013 records (30981 active, 14032 repealed/inactive)",
+   "error": ""
+  },
+  "karFull": {
+   "name": "All-agency K.A.R. corpus (117 agencies, rules.ks.gov API)",
+   "ok": false,
+   "lastAttemptAt": "2026-12-31T16:10:20.943Z",
+   "lastSuccessAt": "2026-12-31T03:23:40.352Z",
+   "detail": "117/117 agencies; 18934 policies",
+   "error": "KAR full refresh failed; prior verified data preserved"
+  },
+  "karAgency115": {
+   "name": "K.A.R. Agency 115 (KDWP) regulations",
+   "ok": false,
+   "lastAttemptAt": "2026-12-31T16:10:26.940Z",
+   "lastSuccessAt": "2026-12-31T02:27:41.560Z",
+   "detail": "220 policies",
+   "error": "Agency 115 KAR refresh failed; prior verified data preserved"
+  },
+  "karMonitorSosProposed": {
+   "name": "Kansas Secretary of State — proposed K.A.R. open for comment",
+   "ok": false,
+   "lastAttemptAt": "2026-12-31T16:11:12.728Z",
+   "lastSuccessAt": "2026-12-31T15:10:40.664Z",
+   "detail": "3 proposed bundles",
+   "error": "HTTP 403"
+  },
+  "karMonitorRegister": {
+   "name": "Kansas Register regulations/notices (rules.ks.gov policy library)",
+   "ok": false,
+   "lastAttemptAt": "2026-12-31T16:11:12.728Z",
+   "lastSuccessAt": "2026-12-31T15:10:40.664Z",
+   "detail": "159 documents across 54 issues",
+   "error": "HTTP 405 [https://rules.ks.gov/api/policy-library-public/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc]"
+  },
+  "kdwp": {
+   "name": "KDWP regulations, seasons, forecasts and notice snapshots",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:10:51.451Z",
+   "lastSuccessAt": "2026-12-31T16:10:51.451Z",
+   "detail": "19 documents (16 web pages refreshed, 0 preserved stale)",
+   "error": "",
+   "staleDocuments": []
+  },
+  "federal": {
+   "name": "Selected federal references (govinfo.gov / ecfr.gov)",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:11.053Z",
+   "lastSuccessAt": "2026-12-31T16:11:11.053Z",
+   "detail": "28 official sources (19 U.S.C. / 9 C.F.R.)",
+   "error": ""
+  },
+  "legislativeNews": {
+   "name": "Kansas Legislature bills & governor actions (official API)",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:39.161Z",
+   "lastSuccessAt": "2026-12-31T16:11:39.161Z",
+   "detail": "25 items from 1483 bills / 305 governor actions",
+   "error": ""
+  },
+  "caseLaw": {
+   "name": "Kansas appellate case law (official snapshot + CourtListener mirror)",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:25.351Z",
+   "lastSuccessAt": "2026-12-31T16:11:25.351Z",
+   "detail": "106 decisions; official source available; mirror available",
+   "error": ""
+  },
+  "references": {
+   "name": "Searchable legal reference index",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:38.924Z",
+   "lastSuccessAt": "2026-12-31T16:11:38.924Z",
+   "detail": "1646 references (198 KAR, 560 KDWP, 106 case law, 782 federal)",
+   "error": ""
+  },
+  "legalDatabaseMeta": {
+   "name": "Legal Database official chapter/agency metadata",
+   "ok": true,
+   "lastAttemptAt": "2026-12-31T16:11:11.200Z",
+   "lastSuccessAt": "2026-12-31T16:11:11.200Z",
+   "detail": "89 chapters / 117 agencies",
+   "error": ""
+  }
+ }
+}

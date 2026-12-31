@@ -1,31 +1,33 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T14:34:22.165Z",
- "version": "0d9984fed6f97d3f",
+ "generatedAt": "2026-12-31T16:11:56.669Z",
+ "version": "3931eddc6bc0a403",
  "counts": {
   "activeIndex": 45009,
-  "fetched": 45014,
+  "uniqueActiveIndex": 45008,
+  "duplicateIndexEntries": 1,
+  "fetched": 45013,
   "active": 30981,
-  "repealed": 14033,
+  "repealed": 14032,
   "failed": 0,
   "inactiveXmlOnly": 2725,
   "inactiveVerified": 2725,
   "inactiveUnexpectedActive": 0,
-  "bytes": 15833988,
+  "bytes": 15834029,
   "activeIndexRecords": 45009,
   "xmlOnlyInactivePages": 2725,
   "verifiedActive": 30981,
   "verifiedActiveXmlOnly": 5,
-  "verifiedRepealedInActiveIndex": 14033,
+  "verifiedRepealedInActiveIndex": 14032,
   "unverifiedActiveIndex": 0,
   "fullyCoveredChapters": 89,
   "totalChapters": 89,
-  "compiledSizeBytes": 15833988,
-  "elapsedMs": 718,
-  "metadataRecords": 45014
+  "compiledSizeBytes": 15834029,
+  "elapsedMs": 990,
+  "metadataRecords": 45013
  },
  "metaFile": "meta.json.gz",
- "metaBytes": 950019,
+ "metaBytes": 950020,
  "chapters": [
   {
    "chapter": "1",
@@ -150,10 +152,10 @@
   {
    "chapter": "16",
    "file": "ch16.json.gz",
-   "records": 226,
+   "records": 225,
    "active": 166,
-   "repealed": 60,
-   "bytes": 68561
+   "repealed": 59,
+   "bytes": 68585
   },
   {
    "chapter": "16a",
@@ -185,7 +187,7 @@
    "records": 1694,
    "active": 1279,
    "repealed": 415,
-   "bytes": 549821
+   "bytes": 549845
   },
   {
    "chapter": "20",
@@ -433,7 +435,7 @@
    "records": 505,
    "active": 384,
    "repealed": 121,
-   "bytes": 175693
+   "bytes": 175686
   },
   {
    "chapter": "49",
@@ -740,5 +742,5 @@
    "bytes": 267635
   }
  ],
- "bytes": 16784007
+ "bytes": 16784049
 }
