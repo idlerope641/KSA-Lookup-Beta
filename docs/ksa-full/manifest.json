@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T13:52:16.345Z",
+ "generatedAt": "2026-12-31T14:34:22.165Z",
  "version": "0d9984fed6f97d3f",
  "counts": {
   "activeIndex": 45009,
@@ -21,7 +21,7 @@
   "fullyCoveredChapters": 89,
   "totalChapters": 89,
   "compiledSizeBytes": 15833988,
-  "elapsedMs": 474,
+  "elapsedMs": 718,
   "metadataRecords": 45014
  },
  "metaFile": "meta.json.gz",

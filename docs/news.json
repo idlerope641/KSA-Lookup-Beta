@@ -1,46 +1,1024 @@
 {
- "updated": "2026-12-27T00:00:00Z",
- "source": "Kansas Legislature — watch list",
+ "updated": "2026-12-31T14:34:19.951Z",
+ "generatedAt": "2026-12-31T14:34:08.645Z",
+ "source": "Kansas Legislature official API + Kansas Revisor/KDWP/case-law references",
+ "sourceFailures": [],
  "items": [
   {
-   "id": "2026-12-27-plate-8115110",
-   "date": "2026-12-27",
-   "title": "New law: license plate frames — warning until Jan 1, 2027",
-   "summary": "K.S.A. 8-15,110 (eff. 7/1/26) bans covering a plate with material, or a frame/object, that affects visibility or legibility. Frames — subsection (a)(2) — get a warning citation until Jan 1, 2027, then an infraction. No Atchison fine on the sheet.",
-   "ksa": [
-    "8-15,110"
-   ],
-   "severity": "watch"
+   "id": "bill-HB2006-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2006 — Providing membership in the KP&F retirement system for certain security officers of the department of corrections and allowing certain service credit purchases of previous KPERS security officer service for purposes of K",
+   "summary": "Official last action: Died in Committee. Providing membership in the KP&F retirement system for certain security officers of the department of corrections and allowing certain service credit purchases of previous KPERS security officer service for purposes of K. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2006",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2006/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2006/hb2006_00_0000.pdf"
+    }
+   ]
   },
   {
-   "id": "2026-12-a",
-   "date": "2026-12-23",
-   "title": "2027 session: bills pre-filed on traffic and criminal law",
-   "summary": "Pre-filed bills are landing ahead of the January gavel. Watch 8-1567 (DUI) and 21-5904 (interference) first.",
-   "ksa": [
-    "8-1567",
-    "21-5904"
-   ],
-   "severity": "watch"
+   "id": "bill-HB2008-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2008 — Modifying the definition of security officer to include certain juvenile corrections officer positions for purposes of the KPERS correctional employees group.",
+   "summary": "Official last action: Died in Committee. Modifying the definition of security officer to include certain juvenile corrections officer positions for purposes of the KPERS correctional employees group. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2008",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2008/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2008/hb2008_00_0000.pdf"
+    }
+   ]
   },
   {
-   "id": "2026-12-b",
-   "date": "2026-12-16",
-   "title": "Agency reminder: ordinance renumbering",
-   "summary": "Confirm city section numbers against the current sheet before writing citations; reprints do not renumber.",
-   "ksa": [
-    "8-142"
+   "id": "bill-HB2010-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2010 — Prohibiting abortion procedures and creating the crimes of unlawful performance of an abortion and unlawful destruction of a fertilized embryo.",
+   "summary": "Official last action: Died in Committee. Prohibiting abortion procedures and creating the crimes of unlawful performance of an abortion and unlawful destruction of a fertilized embryo. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2010",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2010/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2010/hb2010_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-HB2023-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2023 — Creating the election crime of interference with an election official.",
+   "summary": "Official last action: Died in Committee. Creating the election crime of interference with an election official. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2023",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2023/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2023/hb2023_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-HB2076-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2076 — Reducing the authorized amount of days that a child may be placed in a secure facility and eliminating the court's option to extend such authorization.",
+   "summary": "Official last action: Died in Committee. Reducing the authorized amount of days that a child may be placed in a secure facility and eliminating the court's option to extend such authorization. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2076",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2076/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2076/hb2076_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-HB2078-failed-2026-05-05",
+   "date": "2026-05-05",
+   "title": "Failed / Withdrawn: HB2078 — Providing an income tax credit for contributions to a child care provider or intermediary.",
+   "summary": "Official last action: Died in Committee. Providing an income tax credit for contributions to a child care provider or intermediary. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "failed",
+   "statusCode": "failed",
+   "statusLabel": "Failed / Withdrawn",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2078",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Died in Committee",
+   "lastActionAt": "2026-05-05",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2078/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2078/hb2078_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "amend-SB300-introduced-to-enrolled-2026-04-27",
+   "date": "2026-04-27",
+   "title": "Amended: SB300 — introduced vs. enrolled text",
+   "summary": "Official Kansas Legislature versions show 6 removed passages and 6 added passages between \"As introduced\" and \"Enrolled\". Providing for the apportionment of business income by manufacturers of alcoholic liquor depending on whether the taxpayer is a qualifying Kansas investor or a general manufacturer and removing obsolete reference to global intangible low-taxed income provided for under the federal internal revenue co",
+   "status": "amended",
+   "statusCode": "amended",
+   "statusLabel": "Amended",
+   "category": "amended",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "SB300",
+   "lastActionAt": "2026-04-27",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB300/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "amendment": {
+    "fromVersion": "As introduced",
+    "toVersion": "Enrolled",
+    "fromUrl": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_300/sb300_00_0000.pdf",
+    "toUrl": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_300/sb300_enrolled.pdf",
+    "added": [
+     "SENATE BILL N o",
+     "CT concerning taxation; relating",
+     "income tax; providing",
+     "apportionment",
+     "business income for manufacturers",
+     "alcoholic liquor depending on"
+    ],
+    "removed": [
+     "SB 300 2 equity, venture capital, leveraged buyouts, special situations, structured credit, private debt, private real estate funds and natural resources, including any economic or beneficial interest therein; (3) alternative asset custody ",
+     "an account created by the owner of an alternative asset that designates a fiduciary financial institution as custodian or agent and into which the owner transfers, electronically or otherwise, content, materials, data, information, document",
+     "reports and contracts in any form, including, without limitation, evidence of ownership, subscription agreements, private placement memoranda, limited partnership agreements, operating agreements, financial statements, annual and quarterly ",
+     "from the general partner, manager or investment advisor of the alternative asset, an investment contract as defined in K.S.A. 17-12a102(28)(E), and amendments thereto, and any digital asset as defined in K.S.A. 58-4802, and amendments",
+     "thereto, whether such information is in hard copy form or a representation of such information that is stored in a computer readable format; (4) charitable beneficiaries means one or more charities, contributions to which",
+     "are allowable as a deduction pursuant to section 170 of the federal internal revenue code that are designated as beneficiaries of a fidfin trust; (5) custodial services means the safekeeping and management of an"
+    ],
+    "note": "Punctuation and formatting normalized. Open the official version PDFs to verify exact wording."
+   }
+  },
+  {
+   "id": "bill-SB300-enacted-verify-2026-04-17",
+   "date": "2026-04-17",
+   "title": "Enacted—Effective Date Pending Verification: SB300 — Providing for the apportionment of business income by manufacturers of alcoholic liquor depending on whether the taxpayer is a qualifying Kansas investor or a general manufacturer and removing obsolete refer",
+   "summary": "Official last action: Approved by Governor on Monday, April 27, 2026. Providing for the apportionment of business income by manufacturers of alcoholic liquor depending on whether the taxpayer is a qualifying Kansas investor or a general manufacturer and removing obsolete reference to globa. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "SB300",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Approved by Governor (2026-04-27)",
+   "lastActionAt": "2026-04-17",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB300/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "Enrolled",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_300/sb300_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Financial Institutions and Pensions",
+     "amendedStatus": "As Amended by House Committee on Financial Institutions and Pensions",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_300/sb300_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_300/sb300_00_0000.pdf"
+    }
    ],
+   "governorAction": {
+    "status": "signed",
+    "label": "Approved by Governor",
+    "date": "2026-04-27"
+   }
+  },
+  {
+   "id": "bill-SB430-enacted-verify-2026-04-17",
+   "date": "2026-04-17",
+   "title": "Enacted—Effective Date Pending Verification: SB430 — Adding mitragynine to schedule I of the uniform controlled substances act and reconciling multiple amendments to certain statutes in the Kansas criminal code.",
+   "summary": "Official last action: Approved by Governor on Monday, April 27, 2026. Adding mitragynine to schedule I of the uniform controlled substances act and reconciling multiple amendments to certain statutes in the Kansas criminal code. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "SB430",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Approved by Governor (2026-04-27)",
+   "lastActionAt": "2026-04-17",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB430/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "Enrolled",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_430/sb430_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by House Committee",
+     "amendedStatus": "As Amended by House Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_430/sb430_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee",
+     "amendedStatus": "As Amended by Senate Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_430/sb430_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_430/sb430_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "signed",
+    "label": "Approved by Governor",
+    "date": "2026-04-27"
+   }
+  },
+  {
+   "id": "bill-SB82-enacted-verify-2026-04-17",
+   "date": "2026-04-17",
+   "title": "Enacted—Effective Date Pending Verification: SB82 — Providing tax credits for expenditures for lockable gun and ammunition storage and the retail sale of higher ethanol blends of fuel, discontinuing the tax credit for qualified alternative-fueled motor vehicle",
+   "summary": "Official last action: Approved by Governor on Monday, April 27, 2026. Providing tax credits for expenditures for lockable gun and ammunition storage and the retail sale of higher ethanol blends of fuel, discontinuing the tax credit for qualified alternative-fueled motor vehicle property or. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "SB82",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Approved by Governor (2026-04-27)",
+   "lastActionAt": "2026-04-17",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB82/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "Enrolled",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_82/sb82_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Health and Human Services",
+     "amendedStatus": "As Amended by House Committee on Health and Human Services",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_82/sb82_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_82/sb82_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "signed",
+    "label": "Approved by Governor",
+    "date": "2026-04-27"
+   }
+  },
+  {
+   "id": "bill-HB2731-enacted-verify-2026-04-10",
+   "date": "2026-04-10",
+   "title": "Enacted—Effective Date Pending Verification: HB2731 — Substitute for HB 2731 by Committee on Welfare Reform -Requiring the department of health and environment in coordination with the Kansas department for aging and disability services to seek federal approva",
+   "summary": "Official last action: Motion to override veto prevailed; Yea 29, Nay 10, Absent 1. Substitute for HB 2731 by Committee on Welfare Reform -Requiring the department of health and environment in coordination with the Kansas department for aging and disability services to seek federal approval to establish. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "HB2731",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoes Overridden (2026-04-10)",
+   "lastActionAt": "2026-04-10",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2731/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2731/hb2731_enrolled.pdf"
+    },
+    {
+     "version": "{As Amended by Senate Committee of the Whole}",
+     "amendedStatus": "{As Amended by Senate Committee of the Whole}",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2731_02_0000.pdf"
+    },
+    {
+     "version": "Sub",
+     "amendedStatus": "Sub",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2731/hb2731_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2731/hb2731_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "veto-overridden",
+    "label": "Vetoes Overridden",
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "id": "bill-HB2004-enacted-verify-2026-04-09",
+   "date": "2026-04-09",
+   "title": "Enacted—Effective Date Pending Verification: HB2004 — Senate Substitute for HB 2004 by Committee on Government Efficiency - .Requiring the secretary for children and families and the office of inspector general to exchange information and documents related to ",
+   "summary": "Official last action: Motion to override veto prevailed; Yea 29, Nay 10, Absent 1. Senate Substitute for HB 2004 by Committee on Government Efficiency - .Requiring the secretary for children and families and the office of inspector general to exchange information and documents related to cash assistanc. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "HB2004",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoes Overridden (2026-04-09)",
+   "lastActionAt": "2026-04-09",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2004/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_enrolled.pdf"
+    },
+    {
+     "version": "S Sub for",
+     "amendedStatus": "S Sub for",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee on Assessment and Taxation",
+     "amendedStatus": "As Amended by Senate Committee on Assessment and Taxation",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "veto-overridden",
+    "label": "Vetoes Overridden",
+    "date": "2026-04-09"
+   }
+  },
+  {
+   "id": "bill-HB2329-enacted-verify-2026-04-09",
+   "date": "2026-04-09",
+   "title": "Enacted—Effective Date Pending Verification: HB2329 — Changing the name of juvenile crisis intervention centers to juvenile stabilization centers, modifying the intake criteria for such centers, prohibiting certain rules and regulations for such centers, modif",
+   "summary": "Official last action: Motion to override veto prevailed; Yea 29, Nay 10, Absent 1. Changing the name of juvenile crisis intervention centers to juvenile stabilization centers, modifying the intake criteria for such centers, prohibiting certain rules and regulations for such centers, modifying the treat. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "HB2329",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoes Overridden (2026-04-09)",
+   "lastActionAt": "2026-04-09",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2329/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_enrolled.pdf"
+    },
+    {
+     "version": "{As Amended by Senate Committee of the Whole}",
+     "amendedStatus": "{As Amended by Senate Committee of the Whole}",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2329_04_0000.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee on Judiciary",
+     "amendedStatus": "As Amended by Senate Committee on Judiciary",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_03_0000.pdf"
+    },
+    {
+     "version": "{As Amended by House Committee of the Whole}",
+     "amendedStatus": "{As Amended by House Committee of the Whole}",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Corrections and Juvenile Justice",
+     "amendedStatus": "As Amended by House Committee on Corrections and Juvenile Justice",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "veto-overridden",
+    "label": "Vetoes Overridden",
+    "date": "2026-04-09"
+   }
+  },
+  {
+   "id": "bill-HB2372-enacted-verify-2026-04-09",
+   "date": "2026-04-09",
+   "title": "Enacted—Effective Date Pending Verification: HB2372 — Senate Substitute for HB 2372 by Committee on Federal and State Affairs - Creating the crime of unlawful approach of a first responder and providing penalties therefore, requiring traffic laws that apply to",
+   "summary": "Official last action: Motion to override veto prevailed; Yea 31, Nay 9. Senate Substitute for HB 2372 by Committee on Federal and State Affairs - Creating the crime of unlawful approach of a first responder and providing penalties therefore, requiring traffic laws that apply to local and sta. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book.",
+   "status": "enacted-verify",
+   "statusCode": "enacted-verify",
+   "statusLabel": "Enacted—Effective Date Pending Verification",
+   "category": "new",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "HB2372",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoes Overridden (2026-04-09)",
+   "lastActionAt": "2026-04-09",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2372/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/hb2372_enrolled.pdf"
+    },
+    {
+     "version": "S Sub for",
+     "amendedStatus": "S Sub for",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/hb2372_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Federal and State Affairs",
+     "amendedStatus": "As Amended by House Committee on Federal and State Affairs",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/hb2372_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/hb2372_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "veto-overridden",
+    "label": "Vetoes Overridden",
+    "date": "2026-04-09"
+   }
+  },
+  {
+   "id": "bill-HB2164-under-consideration-2026-04-09",
+   "date": "2026-04-09",
+   "title": "Under Consideration: HB2164 — Senate Substitute for HB 2164 by Committee on Judiciary - Prohibiting certain sex offenders from entering onto school property or attending school activities and creating criminal penalties for violation thereof.",
+   "summary": "Official last action: Conference Committee Report not adopted; Yea 40, Nay 83, Absent 2. Senate Substitute for HB 2164 by Committee on Judiciary - Prohibiting certain sex offenders from entering onto school property or attending school activities and creating criminal penalties for violation thereof. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "under-consideration",
+   "statusCode": "under-consideration",
+   "statusLabel": "Under Consideration",
+   "category": "new",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2164",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Conference Committee Report not adopted; Yea 40, Nay 83, Absent 2",
+   "lastActionAt": "2026-04-09",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2164/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "S Sub for",
+     "amendedStatus": "S Sub for",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2164_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2164/hb2164_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-HB2587-vetoed-2026-04-08",
+   "date": "2026-04-08",
+   "title": "Vetoed: HB2587 — Authorizing a licensed private psychiatric hospital to maintain a stock supply of emergency medication kits for pharmaceutical emergencies.",
+   "summary": "Official last action: No motion to reconsider vetoed bill; Veto sustained. Authorizing a licensed private psychiatric hospital to maintain a stock supply of emergency medication kits for pharmaceutical emergencies. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "vetoed",
+   "statusCode": "vetoed",
+   "statusLabel": "Vetoed",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2587",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoed (2026-04-10)",
+   "lastActionAt": "2026-04-08",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2587/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2587/hb2587_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee",
+     "amendedStatus": "As Amended by Senate Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2587_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by House Committee",
+     "amendedStatus": "As Amended by House Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2587/hb2587_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2587/hb2587_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "vetoed",
+    "label": "Vetoed",
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "id": "bill-HB2651-vetoed-2026-04-08",
+   "date": "2026-04-08",
+   "title": "Vetoed: HB2651 — Limiting the use of a summons instead of a warrant for the arrest of a defendant to misdemeanor crimes and requiring that any bond set on a warrant issued after a failure to appear in response to a summons shall not allo",
+   "summary": "Official last action: No motion to reconsider vetoed bill; Veto sustained. Limiting the use of a summons instead of a warrant for the arrest of a defendant to misdemeanor crimes and requiring that any bond set on a warrant issued after a failure to appear in response to a summons shall not allo. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "vetoed",
+   "statusCode": "vetoed",
+   "statusLabel": "Vetoed",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2651",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoed (2026-04-10)",
+   "lastActionAt": "2026-04-08",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2651/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee",
+     "amendedStatus": "As Amended by Senate Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2651_03_0000.pdf"
+    },
+    {
+     "version": "{As Amended by House Committee of the Whole}",
+     "amendedStatus": "{As Amended by House Committee of the Whole}",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Judiciary",
+     "amendedStatus": "As Amended by House Committee on Judiciary",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "vetoed",
+    "label": "Vetoed",
+    "date": "2026-04-10"
+   }
+  },
+  {
+   "id": "bill-HB2527-under-consideration-2026-03-26",
+   "date": "2026-03-26",
+   "title": "Under Consideration: HB2527 — Prohibiting certain sex offenders from entering onto school property or attending school activities, prohibiting courts from assigning a defendant to work release if the defendant is required to register as a sex offende",
+   "summary": "Official last action: Conference Committee Report not adopted; Yea 46, Nay 75, Absent 4. Prohibiting certain sex offenders from entering onto school property or attending school activities, prohibiting courts from assigning a defendant to work release if the defendant is required to register as a sex offende. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "under-consideration",
+   "statusCode": "under-consideration",
+   "statusLabel": "Under Consideration",
+   "category": "new",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2527",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Conference Committee Report not adopted; Yea 46, Nay 75, Absent 4",
+   "lastActionAt": "2026-03-26",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2527/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "As Amended by Senate Committee on Judiciary",
+     "amendedStatus": "As Amended by Senate Committee on Judiciary",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2527_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Corrections and Juvenile Justice",
+     "amendedStatus": "As Amended by House Committee on Corrections and Juvenile Justice",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2527/hb2527_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2527/hb2527_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-HB2702-enacted-not-effective-2026-03-24",
+   "date": "2026-03-24",
+   "title": "Enacted—Not Yet Effective: HB2702 — Providing that applicants for a physician assistant license submit to a criminal record check, providing for the collaboration between physicians and physician assistants and requiring the revocation of a physician assis",
+   "summary": "Official last action: Approved by Governor on Friday, April 3, 2026. Providing that applicants for a physician assistant license submit to a criminal record check, providing for the collaboration between physicians and physician assistants and requiring the revocation of a physician assis. Effective-date text: This act shall take effect and be in force from and after January 1, 2027, and its publication in the statute book.",
+   "status": "enacted-not-effective",
+   "statusCode": "enacted-not-effective",
+   "statusLabel": "Enacted—Not Yet Effective",
+   "category": "upcoming",
+   "proposed": false,
+   "enforceable": false,
+   "bill": "HB2702",
+   "effective": "2027-01-01",
+   "effectiveDate": "2027-01-01",
+   "lastAction": "Approved by Governor (2026-04-03)",
+   "lastActionAt": "2026-03-24",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2702/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2702/hb2702_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by House Committee",
+     "amendedStatus": "As Amended by House Committee",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2702/hb2702_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2702/hb2702_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "signed",
+    "label": "Approved by Governor",
+    "date": "2026-04-03"
+   }
+  },
+  {
+   "id": "bill-HCR5033-proposed-2026-03-06",
+   "date": "2026-03-06",
+   "title": "Proposed—Not Law: HCR5033 — Ratifying and providing for the continuation of the state of disaster emergency declaration issued on February 24, 2026, for certain counties.",
+   "summary": "Official last action: Enrolled and presented to Secretary of State on Friday, March 6, 2026. Ratifying and providing for the continuation of the state of disaster emergency declaration issued on February 24, 2026, for certain counties. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "proposed",
+   "statusCode": "proposed",
+   "statusLabel": "Proposed—Not Law",
+   "category": "new",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HCR5033",
+   "effective": "",
+   "lastAction": "Enrolled and presented to Secretary of State on Friday, March 6, 2026",
+   "lastActionAt": "2026-03-06",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HCR5033/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hcr_5033/hcr5033_enrolled.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hcr_5033/hcr5033_00_0000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-SB79-vetoed-2025-04-10",
+   "date": "2025-04-10",
+   "title": "Vetoed: SB79 — Directing the secretary for children and families to request a waiver from supplemental nutrition assistance program rules that would allow the state to prohibit the purchase of candy and soft drinks with food assistance",
+   "summary": "Official last action: No motion to reconsider vetoed bill; Veto sustained. Directing the secretary for children and families to request a waiver from supplemental nutrition assistance program rules that would allow the state to prohibit the purchase of candy and soft drinks with food assistance. Effective-date text: This act shall take effect and be in force from and after its publication in the statute book. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "vetoed",
+   "statusCode": "vetoed",
+   "statusLabel": "Vetoed",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "SB79",
+   "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
+   "lastAction": "Vetoed (2025-04-11)",
+   "lastActionAt": "2025-04-10",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB79/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "Enrolled",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_79/sb79_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee on Government Efficiency",
+     "amendedStatus": "As Amended by Senate Committee on Government Efficiency",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_79/sb79_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sb_79/sb79_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "vetoed",
+    "label": "Vetoed",
+    "date": "2025-04-11"
+   }
+  },
+  {
+   "id": "bill-HB2028-vetoed-2025-04-09",
+   "date": "2025-04-09",
+   "title": "Vetoed: HB2028 — Reviving a law providing for discounted hunting and fishing licenses for persons who are 65 years of age or older; changing the amount charged for lifetime hunting and fishing licenses for children five and younger to $3",
+   "summary": "Official last action: No motion to reconsider vetoed bill; Veto sustained. Reviving a law providing for discounted hunting and fishing licenses for persons who are 65 years of age or older; changing the amount charged for lifetime hunting and fishing licenses for children five and younger to $3. Effective-date text: This act shall take effect and be in force from and after its publication in the Kansas register. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "vetoed",
+   "statusCode": "vetoed",
+   "statusLabel": "Vetoed",
+   "category": "repealed",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HB2028",
+   "effective": "This act shall take effect and be in force from and after its publication in the Kansas register.",
+   "lastAction": "Vetoed (2025-04-11)",
+   "lastActionAt": "2025-04-09",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2028/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2028/hb2028_enrolled.pdf"
+    },
+    {
+     "version": "{As Amended by Senate Committee of the Whole}",
+     "amendedStatus": "{As Amended by Senate Committee of the Whole}",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2028/hb2028_02_0000.pdf"
+    },
+    {
+     "version": "As Amended by Senate Committee on Agriculture and Natural Resources",
+     "amendedStatus": "As Amended by Senate Committee on Agriculture and Natural Resources",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2028/hb2028_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2028/hb2028_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "vetoed",
+    "label": "Vetoed",
+    "date": "2025-04-11"
+   }
+  },
+  {
+   "id": "bill-HB2359-currently-effective-2025-03-25",
+   "date": "2025-03-25",
+   "title": "Currently Effective: HB2359 — Enacting the uniform adult guardianship and protective proceedings jurisdiction act and the uniform guardianship, conservatorship and other protective arrangements act.",
+   "summary": "Official last action: Approved by Governor on Thursday, April 3, 2025. Enacting the uniform adult guardianship and protective proceedings jurisdiction act and the uniform guardianship, conservatorship and other protective arrangements act. Effective-date text: This act shall take effect and be in force from and after January 1, 2026, and its publication in the statute book.",
+   "status": "currently-effective",
+   "statusCode": "currently-effective",
+   "statusLabel": "Currently Effective",
+   "category": "new",
+   "proposed": false,
+   "enforceable": true,
+   "bill": "HB2359",
+   "effective": "2026-01-01",
+   "effectiveDate": "2026-01-01",
+   "lastAction": "Approved by Governor (2025-04-04)",
+   "lastActionAt": "2025-03-25",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2359/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "info",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2359/hb2359_enrolled.pdf"
+    },
+    {
+     "version": "As Amended by House Committee on Judiciary",
+     "amendedStatus": "As Amended by House Committee on Judiciary",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2359/hb2359_01_0000.pdf"
+    },
+    {
+     "version": "As introduced",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2359/hb2359_00_0000.pdf"
+    }
+   ],
+   "governorAction": {
+    "status": "signed",
+    "label": "Approved by Governor",
+    "date": "2025-04-04"
+   }
+  },
+  {
+   "id": "bill-HR6006-proposed-2025-02-14",
+   "date": "2025-02-14",
+   "title": "Proposed—Not Law: HR6006 — Designating February 5, 2025, as Early Childhood Advocacy Day and recognizing the need to invest in the future success of Kansas by supporting the well-being and education of our youngest residents as well as the parents",
+   "summary": "Official last action: Enrolled on Friday, February 14, 2025. Designating February 5, 2025, as Early Childhood Advocacy Day and recognizing the need to invest in the future success of Kansas by supporting the well-being and education of our youngest residents as well as the parents. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "proposed",
+   "statusCode": "proposed",
+   "statusLabel": "Proposed—Not Law",
+   "category": "new",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "HR6006",
+   "effective": "",
+   "lastAction": "Enrolled on Friday, February 14, 2025",
+   "lastActionAt": "2025-02-14",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HR6006/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hr_6006/hr6006_enrolled.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bill-SR1708-proposed-2025-02-06",
+   "date": "2025-02-06",
+   "title": "Proposed—Not Law: SR1708 — A resolution recognizing the need to invest in the future success of Kansas by supporting the wellbeing and education of our youngest residents.",
+   "summary": "Official last action: Enrolled on Thursday, February 6, 2025. A resolution recognizing the need to invest in the future success of Kansas by supporting the wellbeing and education of our youngest residents. This measure is not currently enforceable law. Verify final enrolled text, gubernatorial action and effective date before relying on it.",
+   "status": "proposed",
+   "statusCode": "proposed",
+   "statusLabel": "Proposed—Not Law",
+   "category": "new",
+   "proposed": true,
+   "enforceable": false,
+   "bill": "SR1708",
+   "effective": "",
+   "lastAction": "Enrolled on Thursday, February 6, 2025",
+   "lastActionAt": "2025-02-06",
+   "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SR1708/",
+   "sourceName": "Kansas Legislature",
+   "verifiedAt": "2026-12-31T14:34:08.645Z",
+   "severity": "watch",
+   "versions": [
+    {
+     "version": "Enrolled",
+     "amendedStatus": "",
+     "document": "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/sr_1708/sr1708_enrolled.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ref-kar-2026-12-31",
+   "date": "2026-12-31",
+   "title": "KAR Agency 115 regulations available: 220 policies",
+   "summary": "198 currently effective Kansas Administrative Regulations for the Department of Wildlife and Parks are available as legal references (not offenses). Verify current effective status on rules.ks.gov.",
+   "sourceUrl": "https://rules.ks.gov/",
+   "status": "reference",
+   "statusCode": "administrative",
+   "statusLabel": "Administrative Regulation",
    "severity": "info"
   },
   {
-   "id": "2026-12-c",
-   "date": "2026-12-04",
-   "title": "School-zone speeding add still $10.00",
-   "summary": "The add-on line on the fine sheet is unchanged; the calculator applies it from the toggle.",
-   "ksa": [
-    "8-1558"
-   ],
+   "id": "ref-kar-full-2026-12-31",
+   "date": "2026-12-31",
+   "title": "All-agency K.A.R. corpus available: 18934 policies across 117 agencies",
+   "summary": "9989 effective and 8945 inactive official Kansas Administrative Regulations are searchable by citation, agency, title and full text under the K.A.R. filter. Verify current effective status on rules.ks.gov before enforcement.",
+   "sourceUrl": "https://rules.ks.gov/",
+   "status": "reference",
+   "statusCode": "administrative",
+   "statusLabel": "Administrative Regulation",
+   "severity": "info"
+  },
+  {
+   "id": "ref-kdwp-2026-12-31",
+   "date": "2026-12-31",
+   "title": "KDWP hunting, fishing and boating regulation summaries available",
+   "summary": "Official Kansas Department of Wildlife and Parks documents (13 documents; kinds: boating, fishing, hunting, hunting-web, fishing-web, fishing-web, hunting-web, hunting-web, fishing-web, boating-web, notices-web, notices-web, notices-web) including regulation summaries, seasons, fees and current notices are searchable as legal references. Check ksoutdoors.gov for emergency closures and current notices before enforcement.",
+   "sourceUrl": "https://ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes",
+   "status": "reference",
+   "statusCode": "kdwp",
+   "statusLabel": "KDWP Update",
+   "category": "kdwp",
+   "severity": "info"
+  },
+  {
+   "id": "ref-caselaw-2026-12-30",
+   "date": "2026-12-30",
+   "title": "Published Kansas appellate decisions index added (34 decisions)",
+   "summary": "A metadata index of published Kansas Supreme Court and Court of Appeals decisions is available as legal references. The index does not summarize holdings; open the official opinion on kscourts.gov before relying on it.",
+   "sourceUrl": "https://kscourts.gov/Cases-Decisions/Decisions",
+   "status": "reference",
+   "statusCode": "case-law",
+   "statusLabel": "Case Law",
+   "category": "case-law",
+   "severity": "info"
+  },
+  {
+   "id": "ref-index-2026-12-31",
+   "date": "2026-12-31",
+   "title": "Legal reference index updated: 1529 references",
+   "summary": "198 effective KAR policies, 515 KDWP regulation excerpts and 34 published case metadata entries are searchable under the K.A.R., KDWP, Case Law and Federal filters. These are references, not offense cards.",
+   "sourceUrl": "https://rules.ks.gov/",
+   "status": "reference",
    "severity": "info"
   }
  ]
