@@ -8,7 +8,7 @@
 const SCOPE_PATH = new URL(self.registration.scope).pathname
 const ENV = SCOPE_PATH.startsWith('/KSA-Lookup-Beta/') ? 'beta' : 'prod'
 const CACHE_PREFIX = `kslaw-${ENV}-`
-const CACHE = `${CACHE_PREFIX}v7`
+const CACHE = `${CACHE_PREFIX}v8`
 // Pre-isolation workers used unscoped cache names. Each environment owns only
 // the legacy caches it actually created; the other environment's are untouched.
 // (Beta only ever shipped v3/v4; production shipped v2/v5.)

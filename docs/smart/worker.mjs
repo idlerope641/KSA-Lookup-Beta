@@ -26,7 +26,7 @@ function resolve(url, fallback) {
 function runQuery(job) {
   if (!engine) return null
   if (job.id !== latestRequest) return null // outdated request cancelled
-  const res = engine.search(job.q, { filter: job.filter, favorites: job.favorites })
+  const res = engine.search(job.q, { filter: job.filter, favorites: job.favorites, scope: job.scope })
   return { type: 'result', id: job.id, ...res }
 }
 
@@ -72,6 +72,7 @@ self.onmessage = async (event) => {
         q: msg.q,
         filter: msg.filter ?? 'All',
         favorites: msg.favorites ?? [],
+        scope: msg.scope ?? null,
       }
       latestRequest = Math.max(latestRequest, msg.id ?? 0)
       const out = runQuery(job)

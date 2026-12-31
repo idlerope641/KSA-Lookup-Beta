@@ -1,13 +1,16 @@
 // Offline all-agency K.A.R. search worker. Compact citation metadata loads
-// first; agency gzip files load on demand and are cached in the environment-
-// scoped offline cache. Deterministic lexical search only.
+// first; only enabled agency gzip files are decompressed for full-text search.
+// Exact K.A.R. citations resolve from the global metadata index even when an
+// agency is disabled; enabledAgencies=null explicitly searches all agencies.
 let baseUrl = ''
 let cacheName = ''
 let manifest = null
 let meta = null
 let metaByCode = new Map()
 let records = null
+let recordsKey = ''
 let loadingPromise = null
+let loadingKey = ''
 
 const STOP = new Set(['the', 'a', 'an', 'of', 'to', 'and', 'or', 'in', 'on', 'for', 'with', 'by', 'from', 'at', 'as', 'is', 'are', 'was', 'were', 'be', 'been', 'that', 'this', 'it', 'not', 'no', 'any', 'all', 'shall', 'may', 'under', 'into', 'upon', 'such', 'which', 'who', 'than', 'then', 'there', 'their', 'its', 'if', 'but', 'other', 'person'])
 
@@ -34,6 +37,14 @@ async function gunzip(buffer) {
   }
   throw new Error('This browser cannot decompress the offline KAR dataset')
 }
+async function cacheNames() {
+  const names = []
+  if (!cacheName || typeof caches === 'undefined') return names
+  for (const name of [cacheName, `${cacheName}-staging`]) {
+    try { if (await caches.has(name)) names.push(name) } catch {}
+  }
+  return names
+}
 async function fetchCached(url) {
   const abs = resolve(url)
   try {
@@ -49,10 +60,12 @@ async function fetchCached(url) {
       return res
     }
   } catch {}
-  if (cacheName && typeof caches !== 'undefined') {
-    const c = await caches.open(cacheName)
-    const hit = await c.match(abs)
-    if (hit) return hit
+  for (const name of await cacheNames()) {
+    try {
+      const c = await caches.open(name)
+      const hit = await c.match(abs)
+      if (hit) return hit
+    } catch {}
   }
   throw new Error('offline and not downloaded: ' + url)
 }
@@ -60,13 +73,12 @@ async function fetchAgency(id) {
   const entry = manifest.agencies.find((a) => String(a.id) === String(id))
   if (!entry) throw new Error(`K.A.R. agency ${id} not in manifest`)
   const url = resolve(entry.file)
-  try {
-    if (cacheName && typeof caches !== 'undefined') {
-      const cache = await caches.open(cacheName)
-      const hit = await cache.match(url)
+  for (const name of await cacheNames()) {
+    try {
+      const hit = await (await caches.open(name)).match(url)
       if (hit) return JSON.parse(await gunzip(await hit.arrayBuffer()))
-    }
-  } catch {}
+    } catch {}
+  }
   const res = await fetch(url, { cache: 'no-cache' })
   if (!res.ok) throw new Error(`K.A.R. agency ${id} HTTP ${res.status}`)
   const buf = await res.arrayBuffer()
@@ -78,36 +90,45 @@ async function fetchAgency(id) {
   } catch {}
   return JSON.parse(await gunzip(buf))
 }
-async function loadAll(onProgress) {
-  if (records) return records
-  if (loadingPromise) return loadingPromise
+async function loadAgencies(agencies, onProgress) {
+  const key = agencies.join(',')
+  if (records && recordsKey === key) return records
+  if (loadingPromise && loadingKey === key) return loadingPromise
+  loadingKey = key
   loadingPromise = (async () => {
     const byAgency = new Map()
-    const agencies = manifest.agencies.map((a) => a.id)
     let cursor = 0
     let done = 0
-    const out = []
-    await Promise.all(Array.from({ length: Math.min(5, agencies.length) }, async () => {
+    await Promise.all(Array.from({ length: Math.min(4, agencies.length) }, async () => {
       while (true) {
         const i = cursor++
         if (i >= agencies.length) break
-        const payload = await fetchAgency(agencies[i])
-        byAgency.set(String(agencies[i]), payload.records || [])
+        const id = agencies[i]
+        const payload = await fetchAgency(id)
+        byAgency.set(String(id), payload.records || [])
         done++
-        if (onProgress && (done % 5 === 0 || done === agencies.length)) onProgress(done, agencies.length)
+        if (onProgress && (done % 4 === 0 || done === agencies.length)) onProgress(done, agencies.length)
       }
     }))
-    for (const recs of byAgency.values()) {
-      for (const r of recs) {
+    const out = []
+    for (const id of agencies) {
+      for (const r of byAgency.get(String(id)) ?? []) {
         const textNorm = normText(`${r.citation} ${r.title} ${r.agencyName} ${r.articleName} ${r.text}`)
         const titleNorm = normText(`${r.citation} ${r.title} ${r.agencyName} ${r.articleName}`)
         out.push({ r, textNorm, titleNorm, code: r.citation })
       }
     }
-    records = out
-    return records
+    return out
   })()
-  return loadingPromise
+  try {
+    const docs = await loadingPromise
+    records = docs
+    recordsKey = key
+    return docs
+  } finally {
+    loadingPromise = null
+    loadingKey = ''
+  }
 }
 function scoreDoc(doc, qTokens, qNorm) {
   let titleHits = 0
@@ -145,9 +166,11 @@ function publicRecord(r, withText, snippet = '') {
     text: withText ? r.text : '', history: '', snippet, score: 0,
   }
 }
-async function search(q, limit = 40) {
+
+async function search(q, limit = 40, opts = {}) {
   const raw = String(q ?? '').trim()
-  if (!raw) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta?.counts ?? null }
+  const totalAgencies = manifest.agencies.length
+  if (!raw) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta?.counts ?? null, totalAgencies }
   const keys = codeKeys(raw)
   if (keys.length && metaByCode.has(keys[0])) {
     const matches = []
@@ -158,11 +181,20 @@ async function search(q, limit = 40) {
       const found = (payload.records || []).find((r) => r.id === m.i || normCode(r.citation) === normCode(m.c))
       if (found) { const rec = publicRecord(found, true, String(found.text ?? '').slice(0, 440)); rec.score = 1e6; out.push(rec) }
     }
-    if (out.length) return { type: 'result', id: 0, results: out, mode: 'exact', counts: meta.counts }
+    if (out.length) return { type: 'result', id: 0, results: out, mode: 'exact', counts: meta.counts, exactGlobal: true, totalAgencies }
   }
   const qTokens = [...new Set(tokensOf(raw))]
-  if (!qTokens.length) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta.counts }
-  const docs = await loadAll((done, total) => post({ type: 'progress', loaded: done, total }))
+  if (!qTokens.length) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta.counts, totalAgencies }
+  const allAgencies = manifest.agencies.map((a) => String(a.id))
+  const valid = new Set(allAgencies)
+  const enabled = Array.isArray(opts.enabledAgencies)
+    ? allAgencies.filter((id) => opts.enabledAgencies.map(String).includes(id) && valid.has(id))
+    : allAgencies
+  const restricted = enabled.length < allAgencies.length
+  if (!enabled.length) {
+    return { type: 'result', id: 0, results: [], mode: 'restricted', counts: meta.counts, restricted: true, searchedAgencies: 0, totalAgencies, totalMatches: 0 }
+  }
+  const docs = await loadAgencies(enabled, (done, total) => post({ type: 'progress', loaded: done, total }))
   const qNorm = normText(raw)
   const scored = []
   for (const doc of docs) {
@@ -174,6 +206,7 @@ async function search(q, limit = 40) {
   const top = scored.slice(0, Math.max(1, Math.min(limit, 50)))
   return {
     type: 'result', id: 0, mode: 'fulltext', counts: meta.counts, totalMatches: scored.length,
+    restricted, searchedAgencies: enabled.length, totalAgencies, searchedRecords: docs.length,
     results: top.map(({ doc, s }, idx) => {
       const rec = publicRecord(doc.r, idx < 10, snippetFor(doc, qTokens))
       rec.score = s.score
@@ -208,7 +241,7 @@ self.onmessage = async (event) => {
   if (msg.type === 'search') {
     if (!meta) { post({ type: 'unavailable', id: msg.id, reason: 'not ready' }); return }
     try {
-      const out = await search(msg.q, msg.limit ?? 40)
+      const out = await search(msg.q, msg.limit ?? 40, { exactOnly: !!msg.exactOnly, enabledAgencies: msg.enabledAgencies ?? null })
       post({ ...out, id: msg.id })
     } catch (err) {
       post({ type: 'search-error', id: msg.id, reason: String(err?.message ?? err) })

@@ -1,17 +1,19 @@
 // Offline full-KSA search worker. Loads compact metadata first for exact
-// citations/titles, then lazily loads compressed chapter datasets for
-// full-text search. Deterministic lexical matching only; no AI or network
-// inference. Chapter gzip files are cached in the environment-scoped cache.
+// citations/titles, then lazily loads ONLY the chapters enabled by the user's
+// Legal Database preferences. Exact citations resolve from the global metadata
+// index even when their chapter is disabled, and the caller can explicitly
+// pass enabledChapters=null for the Search All Kansas Laws override.
 let baseUrl = ''
 let cacheName = ''
 let manifest = null
 let meta = null
 let metaByCode = new Map()
 let records = null
+let recordsKey = ''
 let loadingPromise = null
-let loadedChapters = 0
+let loadingKey = ''
 
-const STOP = new Set(['the', 'a', 'an', 'of', 'to', 'and', 'or', 'in', 'on', 'for', 'with', 'by', 'from', 'at', 'as', 'is', 'are', 'was', 'were', 'be', 'been', 'that', 'this', 'it', 'not', 'no', 'any', 'all', 'shall', 'may', 'under', 'into', 'upon', 'such', 'which', 'who', 'than', 'then', 'there', 'their', 'its', 'if', 'but', 'not', 'other', 'person'])
+const STOP = new Set(['the', 'a', 'an', 'of', 'to', 'and', 'or', 'in', 'on', 'for', 'with', 'by', 'from', 'at', 'as', 'is', 'are', 'was', 'were', 'be', 'been', 'that', 'this', 'it', 'not', 'no', 'any', 'all', 'shall', 'may', 'under', 'into', 'upon', 'such', 'which', 'who', 'than', 'then', 'there', 'their', 'its', 'if', 'but', 'other', 'person'])
 
 function post(msg) { self.postMessage(msg) }
 function resolve(url) { return new URL(url, baseUrl).href }
@@ -28,6 +30,14 @@ function normQueryCode(q) {
   const m = String(q ?? '').trim().match(/^(?:k\.?\s*s\.?\s*a\.?\s*)?(\d{1,3}[a-z]?)\s*[-\u2010-\u2015]\s*([0-9][0-9,]*[a-z]?(?:\s*\([a-z0-9]+\))*)$/i)
   return m ? normCode(`${m[1]}-${m[2]}`) : ''
 }
+async function cacheNames() {
+  const names = []
+  if (!cacheName || typeof caches === 'undefined') return names
+  for (const name of [cacheName, `${cacheName}-staging`]) {
+    try { if (await caches.has(name)) names.push(name) } catch {}
+  }
+  return names
+}
 async function fetchCached(url) {
   const abs = resolve(url)
   try {
@@ -39,10 +49,12 @@ async function fetchCached(url) {
       return res
     }
   } catch {}
-  if (cacheName && typeof caches !== 'undefined') {
-    const c = await caches.open(cacheName)
-    const hit = await c.match(abs)
-    if (hit) return hit
+  for (const name of await cacheNames()) {
+    try {
+      const c = await caches.open(name)
+      const hit = await c.match(abs)
+      if (hit) return hit
+    } catch {}
   }
   throw new Error('offline and not downloaded: ' + url)
 }
@@ -55,34 +67,34 @@ async function gunzip(buffer) {
 }
 async function fetchChapter(ch) {
   const url = resolve(`ch${ch}.json.gz`)
-  try {
-    if (cacheName && typeof caches !== 'undefined') {
-      const cache = await caches.open(cacheName)
-      const hit = await cache.match(url)
+  for (const name of await cacheNames()) {
+    try {
+      const hit = await (await caches.open(name)).match(url)
       if (hit) return JSON.parse(await gunzip(await hit.arrayBuffer()))
-    }
-  } catch {}
+    } catch {}
+  }
   const res = await fetch(url, { cache: 'no-cache' })
   if (!res.ok) throw new Error(`KSA chapter ${ch} HTTP ${res.status}`)
   const buf = await res.arrayBuffer()
   try {
     if (cacheName && typeof caches !== 'undefined') {
       const cache = await caches.open(cacheName)
-      await cache.put(url, new Response(buf.slice(0), { headers: { 'Content-Type': 'application/gzip' } }))
+      await cache.put(url, new Response(buf.slice(0), { headers: { 'Content-Type': 'application/gzip', 'X-Dataset-Bytes': String(buf.byteLength) } }))
     }
   } catch {}
   return JSON.parse(await gunzip(buf))
 }
-async function loadAll(onProgress) {
-  if (records) return records
-  if (loadingPromise) return loadingPromise
+
+async function loadChapters(chapters, onProgress) {
+  const key = chapters.join(',')
+  if (records && recordsKey === key) return records
+  if (loadingPromise && loadingKey === key) return loadingPromise
+  loadingKey = key
   loadingPromise = (async () => {
     const byChapter = new Map()
-    const chapters = manifest.chapters.map((c) => c.chapter)
     let cursor = 0
     let done = 0
-    const out = []
-    await Promise.all(Array.from({ length: Math.min(6, chapters.length) }, async () => {
+    await Promise.all(Array.from({ length: Math.min(4, chapters.length) }, async () => {
       while (true) {
         const i = cursor++
         if (i >= chapters.length) break
@@ -90,23 +102,30 @@ async function loadAll(onProgress) {
         const payload = await fetchChapter(ch)
         byChapter.set(ch, payload.records || [])
         done++
-        loadedChapters = done
-        if (onProgress && (done % 3 === 0 || done === chapters.length)) onProgress(done, chapters.length)
+        if (onProgress && (done % 2 === 0 || done === chapters.length)) onProgress(done, chapters.length)
       }
     }))
     const list = []
-    for (const [ch, recs] of byChapter) {
-      for (const r of recs) {
+    for (const ch of chapters) {
+      for (const r of byChapter.get(ch) ?? []) {
         if (r.status !== 'active') continue
         const textNorm = normText(`${r.title} ${r.text}`)
-        list.push({ ch, r, textNorm, titleNorm: normText(r.title), code: r.code, tokens: null })
+        list.push({ ch, r, textNorm, titleNorm: normText(r.title), code: r.code })
       }
     }
-    records = list
-    return records
+    return list
   })()
-  return loadingPromise
+  try {
+    const list = await loadingPromise
+    records = list
+    recordsKey = key
+    return list
+  } finally {
+    loadingPromise = null
+    loadingKey = ''
+  }
 }
+
 function scoreDoc(doc, qTokens, qNorm) {
   let titleHits = 0
   for (const t of qTokens) if (doc.titleNorm.includes(t)) titleHits++
@@ -130,16 +149,13 @@ function snippetFor(doc, qTokens) {
   const piece = raw.slice(start, start + 420)
   return `${start > 0 ? '…' : ''}${piece}${start + 420 < raw.length ? '…' : ''}`
 }
-function serializeHit(doc, score, withText) {
-  const r = doc.r
-  return {
-    code: r.code, title: r.title, chapter: r.chapter, status: r.status, sourceUrl: r.sourceUrl, history: withText ? r.history : '', text: withText ? r.text : '', snippet: snippetFor(doc, tokensOf('')), hash: r.hash, fetchedAt: r.fetchedAt, score,
-  }
-}
 
-async function search(q, limit = 40, exactOnly = false) {
+async function search(q, limit = 40, opts = {}) {
   const raw = String(q ?? '').trim()
-  if (!raw) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta?.counts ?? null }
+  const totalChapters = manifest.chapters.length
+  if (!raw) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta?.counts ?? null, totalChapters }
+  // Global citation index: exact citation resolution always works regardless
+  // of enabled chapters (the single needed chapter is fetched on demand).
   const code = normQueryCode(raw)
   if (code) {
     const metaHits = metaByCode.get(code) ?? []
@@ -148,18 +164,26 @@ async function search(q, limit = 40, exactOnly = false) {
       try {
         const payload = await fetchChapter(m.ch)
         const found = (payload.records || []).find((r) => r.code === m.c)
-        if (found) out.push({ code: found.code, title: found.title, chapter: found.chapter, status: found.status, sourceUrl: found.sourceUrl, history: found.history, text: found.text, snippet: String(found.text ?? '').slice(0, 420), hash: found.hash, fetchedAt: found.fetchedAt, score: 1e6 })
+        if (found) out.push({ code: found.code, title: found.title, chapter: found.chapter, status: found.status, sourceUrl: found.sourceUrl, history: found.history, text: found.text, snippet: String(found.text ?? '').slice(0, 420), hash: found.hash, fetchedAt: found.fetchedAt, score: 1e6, exactGlobal: true })
       } catch (err) {
-        // Offline without that chapter downloaded: citation metadata still resolves.
-        out.push({ code: m.c, title: m.t, chapter: m.ch, status: m.s, sourceUrl: m.u, history: '', text: '', snippet: 'Chapter text is not downloaded on this device. Download the full KSA offline dataset in Settings while online to view full text offline.', hash: '', fetchedAt: '', score: 1e6 })
+        out.push({ code: m.c, title: m.t, chapter: m.ch, status: m.s, sourceUrl: m.u, history: '', text: '', snippet: 'Chapter text is not downloaded on this device. Download this chapter or the full KSA offline dataset while online to view full text offline.', hash: '', fetchedAt: '', score: 1e6, exactGlobal: true })
       }
     }
-    return { type: 'result', id: 0, results: out, mode: 'exact', counts: meta.counts }
+    return { type: 'result', id: 0, results: out, mode: 'exact', counts: meta.counts, exactGlobal: true, totalChapters }
   }
-  if (exactOnly) return { type: 'result', id: 0, results: [], mode: 'exact-only', counts: meta.counts }
+  if (opts.exactOnly) return { type: 'result', id: 0, results: [], mode: 'exact-only', counts: meta.counts, totalChapters }
   const qTokens = [...new Set(tokensOf(raw))]
-  if (!qTokens.length) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta.counts }
-  const docs = await loadAll((done, total) => post({ type: 'progress', loaded: done, total }))
+  if (!qTokens.length) return { type: 'result', id: 0, results: [], mode: 'empty', counts: meta.counts, totalChapters }
+  const allChapters = manifest.chapters.map((c) => String(c.chapter))
+  const valid = new Set(allChapters)
+  const enabled = Array.isArray(opts.enabledChapters)
+    ? allChapters.filter((ch) => opts.enabledChapters.map(String).includes(ch) && valid.has(ch))
+    : allChapters
+  const restricted = enabled.length < allChapters.length
+  if (!enabled.length) {
+    return { type: 'result', id: 0, results: [], mode: 'restricted', counts: meta.counts, restricted: true, searchedChapters: 0, totalChapters, totalMatches: 0 }
+  }
+  const docs = await loadChapters(enabled, (done, total) => post({ type: 'progress', loaded: done, total }))
   const qNorm = normText(raw)
   const scored = []
   for (const doc of docs) {
@@ -171,6 +195,7 @@ async function search(q, limit = 40, exactOnly = false) {
   const top = scored.slice(0, Math.max(1, Math.min(limit, 50)))
   return {
     type: 'result', id: 0, mode: 'fulltext', counts: meta.counts, totalMatches: scored.length,
+    restricted, searchedChapters: enabled.length, totalChapters, searchedRecords: docs.length,
     results: top.map(({ doc, s }, idx) => ({
       code: doc.code, title: doc.r.title, chapter: doc.r.chapter, status: doc.r.status, sourceUrl: doc.r.sourceUrl,
       history: idx < 10 ? doc.r.history : '', text: idx < 10 ? doc.r.text : '', snippet: snippetFor(doc, qTokens),
@@ -192,11 +217,11 @@ self.onmessage = async (event) => {
       meta = JSON.parse(await gunzip(buf))
       metaByCode = new Map()
       for (const m of meta.records || []) {
-        const keys = [normCode(m.c)]
-        if (!metaByCode.has(keys[0])) metaByCode.set(keys[0], [])
-        metaByCode.get(keys[0]).push(m)
+        const key = normCode(m.c)
+        if (!metaByCode.has(key)) metaByCode.set(key, [])
+        metaByCode.get(key).push(m)
       }
-      post({ type: 'ready', counts: meta.counts, manifest: { chapters: manifest.chapters.length, bytes: manifest.bytes } })
+      post({ type: 'ready', counts: meta.counts, manifest: { chapters: manifest.chapters.length, bytes: manifest.bytes, version: manifest.version } })
     } catch (err) {
       post({ type: 'unavailable', reason: String(err?.message ?? err) })
     }
@@ -205,7 +230,7 @@ self.onmessage = async (event) => {
   if (msg.type === 'search') {
     if (!meta) { post({ type: 'unavailable', id: msg.id, reason: 'not ready' }); return }
     try {
-      const out = await search(msg.q, msg.limit ?? 40, !!msg.exactOnly)
+      const out = await search(msg.q, msg.limit ?? 40, { exactOnly: !!msg.exactOnly, enabledChapters: msg.enabledChapters ?? null })
       post({ ...out, id: msg.id })
     } catch (err) {
       post({ type: 'search-error', id: msg.id, reason: String(err?.message ?? err) })

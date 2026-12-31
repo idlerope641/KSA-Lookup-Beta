@@ -1,0 +1,131 @@
+# Beta-only automated legal synchronization.
+#
+# This workflow is designed to run from the KSA-Lookup-Beta repository. The
+# production source repository is cloned read-only over public HTTPS with no
+# credentials. The only write credential available is the default
+# GITHUB_TOKEN of KSA-Lookup-Beta, whose contents:write permission cannot
+# modify idlerope641/KSA-Lookup (production).
+#
+# In the production source repository this job is skipped by the repository
+# guard below, so merging source changes cannot accidentally run a second copy.
+name: Beta-only legal sync
+
+on:
+  schedule:
+    # Daily at 08:30 UTC, intentionally independent from production sync.
+    - cron: '30 8 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write # scoped to KSA-Lookup-Beta only when run from that repository
+
+concurrency:
+  group: beta-only-legal-sync
+  cancel-in-progress: false
+
+jobs:
+  beta-sync:
+    if: github.repository == 'idlerope641/KSA-Lookup-Beta'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Verify write target is Beta and check out Beta deployment repo
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "idlerope641/KSA-Lookup-Beta"
+          git config --global --add safe.directory "$GITHUB_WORKSPACE/beta"
+          git clone --depth 1 --branch main "https://x-access-token:${GITHUB_TOKEN}@github.com/idlerope641/KSA-Lookup-Beta.git" beta
+          test "$(git -C beta remote get-url origin | sed 's#//[^@]*@#//#')" = "https://github.com/idlerope641/KSA-Lookup-Beta.git"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Clone production source read-only without credentials
+        run: |
+          set -euo pipefail
+          SOURCE_REF="${{ vars.BETA_SOURCE_REF || 'statewide-expansion' }}"
+          git clone --depth 1 --branch "$SOURCE_REF" https://github.com/idlerope641/KSA-Lookup.git source
+          test "$(git -C source remote get-url origin)" = "https://github.com/idlerope641/KSA-Lookup.git"
+          echo "Source clone is read-only public HTTPS; no production write token is present in the source checkout."
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: source/package-lock.json
+
+      - name: Install locked dependencies
+        working-directory: source
+        run: npm ci
+
+      - name: Sync tracked and full KSA corpus
+        working-directory: source
+        run: |
+          npm run sync:resolve
+          npm run sync:discover
+          npm run sync:fetch
+          npm run sync:inventory
+          npm run sync:reconcile
+          npm run sync:ksafull
+        timeout-minutes: 25
+
+      - name: Sync all-agency KAR, KDWP, federal references and feeds
+        working-directory: source
+        run: |
+          npm run sync:karfull
+          npm run sync:kar
+          npm run sync:kdwp
+          npm run sync:federal
+          npm run sync:legaldbmeta
+          npm run sync:clients
+          npm run sync:refindex
+          npm run sync:news
+          npm run sync:emit
+        timeout-minutes: 30
+
+      - name: Validate before building
+        working-directory: source
+        run: |
+          npm run sync:verify
+          npm run security:audit
+
+      - name: Build isolated Beta assets
+        working-directory: source
+        env:
+          NEXT_PUBLIC_BASE_PATH: /KSA-Lookup-Beta
+        run: npm run build
+
+      - name: Stage and stamp Beta-only deployment files
+        working-directory: source
+        run: |
+          set -euo pipefail
+          rm -rf docs
+          cp -R out docs
+          touch docs/.nojekyll
+          node scripts/stamp.mjs
+
+      - name: Refuse to write anything except KSA-Lookup-Beta/docs
+        run: |
+          set -euo pipefail
+          test "$(git -C beta remote get-url origin | sed 's#//[^@]*@#//#')" = "https://github.com/idlerope641/KSA-Lookup-Beta.git"
+          # The source clone has no credentials and is never pushed. Confirm
+          # its origin is not a push target used anywhere below.
+          test "$(git -C source remote get-url origin)" = "https://github.com/idlerope641/KSA-Lookup.git"
+          rm -rf beta/docs
+          cp -R source/docs beta/docs
+          touch beta/docs/.nojekyll
+
+      - name: Commit and push to Beta repository only
+        run: |
+          set -euo pipefail
+          cd beta
+          git config user.name 'beta-legislative-sync[bot]'
+          git config user.email 'beta-legislative-sync[bot]@users.noreply.github.com'
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No Beta documentation changes to publish."
+          else
+            git commit -m "sync: beta legal update $(date -u +%Y-%m-%d)"
+            git push origin HEAD:main
+          fi

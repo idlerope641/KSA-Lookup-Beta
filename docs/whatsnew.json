@@ -1,10 +1,10 @@
 {
-  "id": "2503b545fcb4",
+  "id": "bbaf58219850",
   "title": "KSA Lookup",
   "items": [
-    "Complete official K.S.A. corpus: 45,014 verified records (30,981 active) with full-text search and offline download.",
-    "All-agency K.A.R.: 18,934 policies across 117 agencies, searchable by citation, agency, title and full text.",
-    "Local fine-schedule import: CSV, Excel, PDF and photo OCR with statute matching, flags and mandatory row review.",
-    "Encrypted optional department profiles, new K.A.R./KDWP/Case Law/Federal categories, expanded KDWP notices and 28 federal references."
+    "Legal Database settings with all 89 official K.S.A. chapters, all 117 K.A.R. agencies, optional enforcement profiles, selective/complete offline downloads and Search All override.",
+    "Imported fine schedules now integrate into legal cards, citation baskets, court costs and speeding calculations with tiers, surcharges, court-cost exceptions, local ordinances and mandatory appearances.",
+    "Explicit native-camera document photography, News categories, legal-change watch cheat sheets, KDWP seasonal warnings and encrypted backups that include search preferences.",
+    "Beta-only automated sync workflow added; production remains untouched."
   ]
 }

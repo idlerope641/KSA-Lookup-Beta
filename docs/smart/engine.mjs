@@ -684,16 +684,28 @@ export function buildEngine(index) {
 
 // ---------- search ------------------------------------------------------------
 
-function poolPredicate(filter, favorites, favoritesSet) {
+function poolPredicate(filter, favorites, favoritesSet, scope) {
+  const scoped = !!(scope && !scope.searchAll)
+  const chapters = scoped && Array.isArray(scope.chapters) ? new Set(scope.chapters.map(String)) : null
+  const agencies = scoped && Array.isArray(scope.agencies) ? new Set(scope.agencies.map(String)) : null
   return (d) => {
-    if (filter === 'Favorites') return favoritesSet.has(d.id)
-    if (filter === 'Traffic') return d.doc.category === 'Traffic'
-    if (filter === 'Criminal') return d.doc.category === 'Criminal'
-    if (filter === 'City Ordinances') return d.doc.subCategory === 'Atchison City Ordinances'
-    if (filter === 'K.A.R.') return d.doc.referenceType === 'kar'
-    if (filter === 'KDWP') return d.doc.referenceType === 'kdwp'
-    if (filter === 'Case Law') return d.doc.referenceType === 'case_law'
-    if (filter === 'Federal') return d.doc.referenceType === 'federal'
+    if (filter === 'Favorites' && !favoritesSet.has(d.id)) return false
+    else if (filter === 'Traffic' && d.doc.category !== 'Traffic') return false
+    else if (filter === 'Criminal' && d.doc.category !== 'Criminal') return false
+    else if (filter === 'City Ordinances' && d.doc.subCategory !== 'Atchison City Ordinances') return false
+    else if (filter === 'K.A.R.' && d.doc.referenceType !== 'kar') return false
+    else if (filter === 'KDWP' && d.doc.referenceType !== 'kdwp') return false
+    else if (filter === 'Case Law' && d.doc.referenceType !== 'case_law') return false
+    else if (filter === 'Federal' && d.doc.referenceType !== 'federal') return false
+    if (chapters && d.doc.ksaCode) {
+      const chapter = String(d.doc.ksaCode).toLowerCase().split('-')[0]
+      if (!chapters.has(chapter)) return false
+    }
+    if (agencies && d.doc.referenceType === 'kar') {
+      const source = String(d.doc.referenceId ?? d.doc.referenceCitation ?? '')
+      const m = source.match(/(\d+)-/) || String(d.doc.referenceCitation ?? '').match(/(?:K\.?\s*A\.?\s*R\.?\s*)?(\d+)-/i)
+      if (m && !agencies.has(String(Number.parseInt(m[1], 10)))) return false
+    }
     return true
   }
 }
@@ -792,7 +804,8 @@ function runSearch(rawQuery, opts, engine, ctx) {
     }
   }
 
-  const inPool = poolPredicate(filter, favorites, favoritesSet)
+  const exactCitationPool = poolPredicate(filter, favorites, favoritesSet)
+  const inPool = poolPredicate(filter, favorites, favoritesSet, opts.scope)
   const results = []
   const resultByIndex = new Map()
 
@@ -802,7 +815,7 @@ function runSearch(rawQuery, opts, engine, ctx) {
     const ordered = [...resolved.exactDocs].sort((a, b) => a.docIndex - b.docIndex)
     for (const e of ordered) {
       const d = docs[e.docIndex]
-      if (!inPool(d)) continue
+      if (!exactCitationPool(d)) continue
       const st = d.ref
       const item = {
         id: d.id,
