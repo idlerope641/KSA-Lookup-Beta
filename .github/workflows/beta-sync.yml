@@ -73,15 +73,21 @@ jobs:
       - name: Sync all-agency KAR, KDWP, federal references and feeds
         working-directory: source
         run: |
-          npm run sync:karfull
-          npm run sync:kar
-          npm run sync:kdwp
-          npm run sync:federal
-          npm run sync:legaldbmeta
+          # Remote official sources can temporarily rate-limit or reject
+          # datacenter requests (for example HTTP 405 from rules.ks.gov). Each
+          # sync script writes only after a complete successful fetch, so a
+          # failed refresh is non-fatal: keep the previously verified committed
+          # data and let sync:verify gate the result before deployment.
+          warn() { echo "::warning::$1 failed; preserving previously verified committed data"; }
+          npm run sync:karfull || warn "KAR full refresh"
+          npm run sync:kar || warn "Agency 115 KAR refresh"
+          npm run sync:kdwp || warn "KDWP refresh"
+          npm run sync:federal || warn "Federal reference refresh"
+          npm run sync:legaldbmeta || warn "Legal Database metadata refresh"
           npm run sync:clients
-          npm run sync:refindex
-          npm run sync:news
-          npm run sync:emit
+          npm run sync:refindex || warn "Reference index refresh"
+          npm run sync:news || warn "News generation"
+          npm run sync:emit || warn "Legislative diff emit"
         timeout-minutes: 30
 
       - name: Validate before building
