@@ -1,9 +1,10 @@
 {
-  "id": "51866e52f93d",
+  "id": "2503b545fcb4",
   "title": "KSA Lookup",
   "items": [
-    "Statewide expansion revision: K.A.R., KDWP, Case Law and Federal search categories added.",
-    "Federal references and current KDWP web pages added; department profiles are now encrypted and optional for new users.",
-    "Full KSA full-text corpus, all-agency KAR, KDWP notices and fine-schedule import remain documented gaps in the compliance matrix."
+    "Complete official K.S.A. corpus: 45,014 verified records (30,981 active) with full-text search and offline download.",
+    "All-agency K.A.R.: 18,934 policies across 117 agencies, searchable by citation, agency, title and full text.",
+    "Local fine-schedule import: CSV, Excel, PDF and photo OCR with statute matching, flags and mandatory row review.",
+    "Encrypted optional department profiles, new K.A.R./KDWP/Case Law/Federal categories, expanded KDWP notices and 28 federal references."
   ]
 }

@@ -8,7 +8,7 @@
 const SCOPE_PATH = new URL(self.registration.scope).pathname
 const ENV = SCOPE_PATH.startsWith('/KSA-Lookup-Beta/') ? 'beta' : 'prod'
 const CACHE_PREFIX = `kslaw-${ENV}-`
-const CACHE = `${CACHE_PREFIX}v6`
+const CACHE = `${CACHE_PREFIX}v7`
 // Pre-isolation workers used unscoped cache names. Each environment owns only
 // the legacy caches it actually created; the other environment's are untouched.
 // (Beta only ever shipped v3/v4; production shipped v2/v5.)
@@ -25,6 +25,14 @@ const KEEP = [
   './smart/worker.mjs',
   './smart/engine.mjs',
   './smart/lexicon.mjs',
+  // Full-KSA search worker. Chapter datasets are not precached; they load on
+  // demand and are explicitly managed by the Settings offline controls.
+  './ksa-full/worker.mjs',
+  './ksa-full/manifest.json',
+  './ksa-full/meta.json.gz',
+  './kar-full/worker.mjs',
+  './kar-full/manifest.json',
+  './kar-full/meta.json.gz',
 ]
 
 // Collect every same-scope asset the app shell references (hashed JS/CSS
@@ -109,7 +117,8 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(req)
       .then((res) => {
-        if (res && res.ok) {
+        const datasetRequest = /\/(?:ksa-full|kar-full)\//.test(new URL(req.url).pathname)
+        if (res && res.ok && !datasetRequest) {
           const copy = res.clone()
           caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => undefined)
         }
