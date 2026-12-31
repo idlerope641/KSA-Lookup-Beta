@@ -62,12 +62,17 @@ jobs:
       - name: Sync tracked and full KSA corpus
         working-directory: source
         run: |
-          npm run sync:resolve
-          npm run sync:discover
-          npm run sync:fetch
-          npm run sync:inventory
-          npm run sync:reconcile
-          npm run sync:ksafull
+          node scripts/sync/record-sync-failure.mjs --reset
+          # Each sync script stages or writes only after a complete successful
+          # fetch. Remote failures preserve the previous verified committed data
+          # and are reported as warnings; sync:verify still gates the final data.
+          warn() { echo "::warning::$2 ($1) failed; preserving previously verified committed data"; node scripts/sync/record-sync-failure.mjs "$1" "$2 failed; prior verified data preserved"; }
+          npm run sync:resolve || warn "ksaResolve" "KSA URL resolve"
+          npm run sync:discover || warn "ksaDiscover" "KSA discovery"
+          npm run sync:fetch || warn "ksaTracked" "KSA tracked fetch"
+          npm run sync:inventory || warn "ksaInventory" "KSA inventory"
+          npm run sync:reconcile || warn "ksaReconcile" "KSA tracked reconcile"
+          npm run sync:ksafull || warn "ksaFull" "KSA full corpus"
         timeout-minutes: 25
 
       - name: Sync all-agency KAR, KDWP, federal references and feeds
@@ -78,21 +83,25 @@ jobs:
           # sync script writes only after a complete successful fetch, so a
           # failed refresh is non-fatal: keep the previously verified committed
           # data and let sync:verify gate the result before deployment.
-          warn() { echo "::warning::$1 failed; preserving previously verified committed data"; }
-          npm run sync:karfull || warn "KAR full refresh"
-          npm run sync:kar || warn "Agency 115 KAR refresh"
-          npm run sync:kdwp || warn "KDWP refresh"
-          npm run sync:federal || warn "Federal reference refresh"
-          npm run sync:legaldbmeta || warn "Legal Database metadata refresh"
+          warn() { echo "::warning::$2 ($1) failed; preserving previously verified committed data"; node scripts/sync/record-sync-failure.mjs "$1" "$2 failed; prior verified data preserved"; }
+          npm run sync:karfull || warn "karFull" "KAR full refresh"
+          npm run sync:kar || warn "karAgency115" "Agency 115 KAR refresh"
+          npm run sync:kdwp || warn "kdwp" "KDWP refresh"
+          npm run sync:federal || warn "federal" "Federal reference refresh"
+          npm run sync:legaldbmeta || warn "legalDatabaseMeta" "Legal Database metadata refresh"
           npm run sync:clients
-          npm run sync:refindex || warn "Reference index refresh"
-          npm run sync:news || warn "News generation"
-          npm run sync:emit || warn "Legislative diff emit"
+          npm run sync:kar-monitor || warn "karMonitor" "KAR Register/proposed monitoring"
+          npm run sync:caselaw || warn "caseLaw" "Kansas case-law refresh"
+          npm run sync:refindex || warn "references" "Reference index refresh"
+          npm run sync:news || warn "legislativeNews" "Legislative/News generation"
+          npm run sync:emit || warn "legislativeEmit" "Legislative diff emit"
+          npm run sync:source-status || warn "sourceStatus" "Source status manifest"
         timeout-minutes: 30
 
       - name: Validate before building
         working-directory: source
         run: |
+          npm run audit:coverage
           npm run sync:verify
           npm run security:audit
 
