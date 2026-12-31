@@ -16,7 +16,7 @@ const CONCEPT_WEIGHT = 2.6
 const EXACT_SCORE = 1e6
 const DEFAULT_MIN_COVERAGE = 0.55
 const DEFAULT_MIN_SCORE = 5.5
-const REFERENCE_INTENT_PATTERN = /\b(?:hunt(?:ing)?|fish(?:ing)?|boating?|wildlife|deer|turkey|elk|antelope|quail|pheasant|prairie chicken|rabbit|squirrel|furbear\w*|furharvest\w*|trapping|season|bag limit|creel|possession limit|license|permit|k\.?\s*a\.?\s*r|kar|regulation|administrative|kdwp|kansas department of wildlife|case law|supreme court|court of appeals|published opinion|opinion|docket|appellant|appellee|reporter|state v)\b/i
+const REFERENCE_INTENT_PATTERN = /\b(?:hunt(?:ing)?|fish(?:ing)?|boating?|wildlife|deer|turkey|elk|antelope|quail|pheasant|prairie chicken|rabbit|squirrel|furbear\w*|furharvest\w*|trapping|season|bag limit|creel|possession limit|license|permit|k\.?\s*a\.?\s*r|kar|regulation|administrative|kdwp|kansas department of wildlife|case law|supreme court|court of appeals|published opinion|opinion|docket|appellant|appellee|reporter|state v|federal|u\.s\.c|c\.f\.r|united states code|color of law|deprivation of rights|migratory bird|hobbs act)\b/i
 
 // ---------- text normalisation ------------------------------------------------
 
@@ -690,7 +690,10 @@ function poolPredicate(filter, favorites, favoritesSet) {
     if (filter === 'Traffic') return d.doc.category === 'Traffic'
     if (filter === 'Criminal') return d.doc.category === 'Criminal'
     if (filter === 'City Ordinances') return d.doc.subCategory === 'Atchison City Ordinances'
-    if (filter === 'Legal References') return !!d.doc.referenceType
+    if (filter === 'K.A.R.') return d.doc.referenceType === 'kar'
+    if (filter === 'KDWP') return d.doc.referenceType === 'kdwp'
+    if (filter === 'Case Law') return d.doc.referenceType === 'case_law'
+    if (filter === 'Federal') return d.doc.referenceType === 'federal'
     return true
   }
 }
@@ -875,7 +878,7 @@ function runSearch(rawQuery, opts, engine, ctx) {
   for (const d of docs) {
     if (!inPool(d)) continue
     if (resultByIndex.has(d.index)) continue
-    if (d.doc.referenceType && filter !== 'Legal References' && filter !== 'Favorites' && !referenceIntent) continue
+    if (d.doc.referenceType && !['K.A.R.', 'KDWP', 'Case Law', 'Federal', 'Favorites'].includes(filter) && !referenceIntent) continue
 
     let score = 0
     let lex = 0

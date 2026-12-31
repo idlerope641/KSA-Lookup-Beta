@@ -1,9 +1,9 @@
 {
-  "id": "1fc390dee9cd",
+  "id": "51866e52f93d",
   "title": "KSA Lookup",
   "items": [
-    "Statewide expansion: complete KSA inventory reconciliation, KAR Agency 115 and KDWP regulation references.",
-    "Added legal reference cards, published case-law metadata index, department profiles with export/import, first-run welcome guide and expanded News and Cheat sheets.",
-    "Offline sync, verification and security audits updated; deployed to Beta only."
+    "Statewide expansion revision: K.A.R., KDWP, Case Law and Federal search categories added.",
+    "Federal references and current KDWP web pages added; department profiles are now encrypted and optional for new users.",
+    "Full KSA full-text corpus, all-agency KAR, KDWP notices and fine-schedule import remain documented gaps in the compliance matrix."
   ]
 }
