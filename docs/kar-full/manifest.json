@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T16:11:57.240Z",
+ "generatedAt": "2027-01-01T16:55:11.139Z",
  "version": "a2df20cbb78fd156",
  "counts": {
   "agencies": 117,
@@ -22,7 +22,7 @@
   "note": "Administrative regulations are legal references, not offenses. Verify current effective status before enforcement."
  },
  "metaFile": "meta.json.gz",
- "metaBytes": 682508,
+ "metaBytes": 682509,
  "agencies": [
   {
    "id": "1",
@@ -961,5 +961,5 @@
    "bytes": 196
   }
  ],
- "bytes": 9520705
+ "bytes": 9520706
 }

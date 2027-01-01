@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects (ignored by GitHub Pages).
+# Invitation links use /?invite=<token>; the redirect below only supports the
+# friendlier /invite/<token> path without putting the token in a server log.
+/invite/*  /index.html  200
+# Static export handles trailing slashes; keep unknown paths on the app shell.
+/admin/*  /index.html  200

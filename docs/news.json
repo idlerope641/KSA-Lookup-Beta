@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T16:11:53.827Z",
- "generatedAt": "2026-12-31T16:11:39.161Z",
- "karMonitorGeneratedAt": "2026-12-31T16:11:12.728Z",
- "caseLawGeneratedAt": "2026-12-31T16:11:25.351Z",
- "kdwpGeneratedAt": "2026-12-31T16:10:51.451Z",
+ "updated": "2027-01-01T16:55:07.667Z",
+ "generatedAt": "2027-01-01T16:54:52.436Z",
+ "karMonitorGeneratedAt": "2027-01-01T16:54:22.236Z",
+ "caseLawGeneratedAt": "2027-01-01T16:54:40.685Z",
+ "kdwpGeneratedAt": "2027-01-01T16:53:45.608Z",
  "source": "Kansas Legislature official API + Kansas Secretary of State KAR/Register + KDWP snapshots + Kansas Judicial Branch/CourtListener mirror",
  "sourceFailures": [
-  "KAR sosProposed: HTTP 403",
-  "KAR ksRegister: HTTP 405 [https://rules.ks.gov/api/policy-library-public/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc]",
+  "KAR sosProposed: HTTP 403 (https://www.sos.ks.gov/publications/pubs_kar_inprocess.aspx)",
+  "KAR ksRegister: HTTP 405 (https://rules.ks.gov/api/policy-library-public/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc) [https://rules.ks.gov/api/policy-library-public/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc]",
   "Sync karFull: KAR full refresh failed; prior verified data preserved",
   "Sync karAgency115: Agency 115 KAR refresh failed; prior verified data preserved"
  ],
@@ -29,7 +29,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2006/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -56,7 +56,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2008/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -83,7 +83,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2010/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -110,7 +110,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2023/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -137,7 +137,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2076/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -164,7 +164,7 @@
    "lastActionAt": "2026-05-05",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2078/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -190,7 +190,7 @@
    "effective": "This act shall take effect and be in force from and after its publication in the statute book.",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB300/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "amendment": {
     "fromVersion": "As introduced",
@@ -233,7 +233,7 @@
    "lastActionAt": "2026-04-17",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB300/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -275,7 +275,7 @@
    "lastActionAt": "2026-04-17",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB430/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -322,7 +322,7 @@
    "lastActionAt": "2026-04-17",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB82/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -364,7 +364,7 @@
    "lastActionAt": "2026-04-10",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2731/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -411,7 +411,7 @@
    "lastActionAt": "2026-04-09",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2004/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -458,7 +458,7 @@
    "lastActionAt": "2026-04-09",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2329/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -515,7 +515,7 @@
    "lastActionAt": "2026-04-09",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2372/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -562,7 +562,7 @@
    "lastActionAt": "2026-04-09",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2164/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -594,7 +594,7 @@
    "lastActionAt": "2026-04-08",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2587/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -641,7 +641,7 @@
    "lastActionAt": "2026-04-08",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2651/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -693,7 +693,7 @@
    "lastActionAt": "2026-03-26",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2527/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -714,16 +714,16 @@
    ]
   },
   {
-   "id": "bill-HB2702-enacted-not-effective-2026-03-24",
+   "id": "bill-HB2702-currently-effective-2026-03-24",
    "date": "2026-03-24",
-   "title": "Enacted—Not Yet Effective: HB2702 — Providing that applicants for a physician assistant license submit to a criminal record check, providing for the collaboration between physicians and physician assistants and requiring the revocation of a physician assis",
+   "title": "Currently Effective: HB2702 — Providing that applicants for a physician assistant license submit to a criminal record check, providing for the collaboration between physicians and physician assistants and requiring the revocation of a physician assis",
    "summary": "Official last action: Approved by Governor on Friday, April 3, 2026. Providing that applicants for a physician assistant license submit to a criminal record check, providing for the collaboration between physicians and physician assistants and requiring the revocation of a physician assis. Effective-date text: This act shall take effect and be in force from and after January 1, 2027, and its publication in the statute book.",
-   "status": "enacted-not-effective",
-   "statusCode": "enacted-not-effective",
-   "statusLabel": "Enacted—Not Yet Effective",
-   "category": "upcoming",
+   "status": "currently-effective",
+   "statusCode": "currently-effective",
+   "statusLabel": "Currently Effective",
+   "category": "new",
    "proposed": false,
-   "enforceable": false,
+   "enforceable": true,
    "bill": "HB2702",
    "effective": "2027-01-01",
    "effectiveDate": "2027-01-01",
@@ -731,8 +731,8 @@
    "lastActionAt": "2026-03-24",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2702/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
-   "severity": "watch",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
+   "severity": "info",
    "versions": [
     {
      "version": "Enrolled",
@@ -773,7 +773,7 @@
    "lastActionAt": "2026-03-06",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HCR5033/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -805,7 +805,7 @@
    "lastActionAt": "2025-04-10",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SB79/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -847,7 +847,7 @@
    "lastActionAt": "2025-04-09",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2028/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -895,7 +895,7 @@
    "lastActionAt": "2025-03-25",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HB2359/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "info",
    "versions": [
     {
@@ -937,7 +937,7 @@
    "lastActionAt": "2025-02-14",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/HR6006/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -964,7 +964,7 @@
    "lastActionAt": "2025-02-06",
    "sourceUrl": "https://kslegislature.gov/b2025_26/bills/SR1708/",
    "sourceName": "Kansas Legislature",
-   "verifiedAt": "2026-12-31T16:11:39.161Z",
+   "verifiedAt": "2027-01-01T16:54:52.436Z",
    "severity": "watch",
    "versions": [
     {
@@ -1000,7 +1000,7 @@
   },
   {
    "id": "kar-mon-kar-proposed-2027-01-06-4_proposed_20261105_20270106.pdf-proposed-k-a-r-not-in-effect-2027-01-06",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "title": "Proposed K.A.R. hearing notice — Agriculture, Kansas Department of (hearing 2027-01-06)",
    "summary": "PROPOSED — NOT IN EFFECT AND NOT LAW. Kansas Secretary of State lists proposed permanent regulations: 4-2-21. Hearing date: 2027-01-06. 4-2-21 Registration fees for wholesalers and retailers. This is a proposal open for comment, not an enforceable regulation; verify the hearing notice and adopted text with the agency and rules.ks.gov.",
    "sourceUrl": "https://sos.ks.gov/publications/pubs_kar_inprocess.aspx",
@@ -1012,7 +1012,7 @@
    "proposed": true,
    "enforceable": false,
    "lastAction": "Proposed K.A.R. hearing 2027-01-06",
-   "lastActionAt": "2026-12-31",
+   "lastActionAt": "2027-01-01",
    "verifiedAt": "2026-12-31",
    "severity": "watch",
    "regulation": {
@@ -1030,7 +1030,7 @@
   },
   {
    "id": "kar-mon-kar-proposed-2027-02-23-9_proposed_20261224_20270223.pdf-proposed-k-a-r-not-in-effect-2027-02-23",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "title": "Proposed K.A.R. hearing notice — Animal Health, Div of-Kansas Department of Agriculture (hearing 2027-02-23)",
    "summary": "PROPOSED — NOT IN EFFECT AND NOT LAW. Kansas Secretary of State lists proposed permanent regulations: 9-18-4, 9-18-21, 9-18-23, 9-18-31, 9-18-32, 9-18-33, 9-18-34. Hearing date: 2027-02-23. 9-18-4 Definitions; 9-18-21 Adequate veterinary medical care; 9-18-23 Transfer, movement, adoption, or other permanent relocation of animals exhibiting signs of or diagnosed with a known infectious, contagious, or communicable disease; 9-18-31 Euthanasia methods; prohibition; 9-18-32 Notifications required by licensees; 9-18-33 Initial and renewal license and permit applications; 9-18-34 Dogs and cats; spaying or neutering prior to transfer. This is a proposal open for comment, not an enforceable regulation; verify the hearing notice and adopted text with the agency and rules.ks.gov.",
    "sourceUrl": "https://sos.ks.gov/publications/pubs_kar_inprocess.aspx",
@@ -1042,7 +1042,7 @@
    "proposed": true,
    "enforceable": false,
    "lastAction": "Proposed K.A.R. hearing 2027-02-23",
-   "lastActionAt": "2026-12-31",
+   "lastActionAt": "2027-01-01",
    "verifiedAt": "2026-12-31",
    "severity": "watch",
    "regulation": {
@@ -1066,7 +1066,7 @@
   },
   {
    "id": "kar-mon-kar-proposed-2027-02-08-129_proposed_20261203_20270208.pdf-proposed-k-a-r-not-in-effect-2027-02-08",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "title": "Proposed K.A.R. hearing notice — Health Care Finance, Div. of-Department of Health and Environment (hearing 2027-02-08)",
    "summary": "PROPOSED — NOT IN EFFECT AND NOT LAW. Kansas Secretary of State lists proposed permanent regulations: 129-14-31, 129-14-32. Hearing date: 2027-02-08. 129-14-31 Insurance coverage; 129-14-32 Premium payment requirement. This is a proposal open for comment, not an enforceable regulation; verify the hearing notice and adopted text with the agency and rules.ks.gov.",
    "sourceUrl": "https://sos.ks.gov/publications/pubs_kar_inprocess.aspx",
@@ -1078,7 +1078,7 @@
    "proposed": true,
    "enforceable": false,
    "lastAction": "Proposed K.A.R. hearing 2027-02-08",
-   "lastActionAt": "2026-12-31",
+   "lastActionAt": "2027-01-01",
    "verifiedAt": "2026-12-31",
    "severity": "watch",
    "regulation": {
@@ -2026,24 +2026,24 @@
    }
   },
   {
-   "id": "kar-mon-kar-register-054778-adopted-k-a-r-not-yet-effective-2027-01-01",
+   "id": "kar-mon-kar-register-054778-adopted-k-a-r-effective-2027-01-01",
    "date": "2026-12-17",
-   "title": "Adopted K.A.R. — not yet effective (2027-01-01) — Kansas Department of Wildlife and Parks: 115-2-1, 115-25-14, 115-18-12",
-   "summary": "Permanent Kansas Administrative Regulations published in Kansas Register Vol. 45, Issue 51 (Doc. No. 054778): 115-2-1, 115-25-14, 115-18-12. The official text states an effective/amended date of 2027-01-01 (future — not yet effective; do not treat as currently enforceable). Verify current effective status and any later amendments on rules.ks.gov before enforcement.",
+   "title": "Adopted K.A.R. (2027-01-01) — Kansas Department of Wildlife and Parks: 115-2-1, 115-25-14, 115-18-12",
+   "summary": "Permanent Kansas Administrative Regulations published in Kansas Register Vol. 45, Issue 51 (Doc. No. 054778): 115-2-1, 115-25-14, 115-18-12. The official text states an effective/amended date of 2027-01-01. Verify current effective status and any later amendments on rules.ks.gov before enforcement.",
    "sourceUrl": "https://rules.ks.gov/browse/collections/29b1a920-facc-44b1-89b2-a5ef675bf1bc/policies/d5fc9117-939e-4b41-bc90-7ac0d6abce06",
    "sourceName": "Kansas Secretary of State / Kansas Register",
    "status": "administrative",
    "statusCode": "administrative",
-   "statusLabel": "Adopted K.A.R.—Not Yet Effective",
+   "statusLabel": "Adopted K.A.R.—Effective",
    "category": "administrative",
    "proposed": false,
-   "enforceable": false,
+   "enforceable": true,
    "effective": "2027-01-01",
    "effectiveDate": "2027-01-01",
    "lastAction": "Kansas Register Vol. 45, Issue 51 (Doc. No. 054778)",
    "lastActionAt": "2026-12-17",
    "verifiedAt": "2026-12-31",
-   "severity": "watch",
+   "severity": "info",
    "regulation": {
     "type": "permanent",
     "agency": "Kansas Department of Wildlife and Parks",
@@ -2057,7 +2057,7 @@
     "issue": "Issue 51 - December 17, 2026",
     "issueDate": "2026-12-17",
     "proposed": false,
-    "enforceable": false
+    "enforceable": true
    }
   },
   {
@@ -2302,8 +2302,8 @@
    }
   },
   {
-   "id": "ref-kdwp-19-914619",
-   "date": "2026-12-31",
+   "id": "ref-kdwp-19-914568",
+   "date": "2027-01-01",
    "title": "KDWP hunting, fishing and boating regulation references: 19 official documents",
    "summary": "Official Kansas Department of Wildlife and Parks documents (19 documents; kinds: boating, fishing, hunting, hunting-web, fishing-web, boating-web, notices-web) including regulation summaries, seasons, fees, forecasts, reports and current notices are searchable as legal references. Seasonal pages are snapshots; verify current emergency closures, area restrictions and WMA notices on ksoutdoors.gov before enforcement.",
    "sourceUrl": "https://ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes",
@@ -2315,10 +2315,10 @@
    "severity": "info"
   },
   {
-   "id": "kdwp-notice-kdwp-web-fall-2026-faq-7a895263d3",
-   "date": "2026-12-31",
-   "title": "KDWP notice/season update (page updated 2026-12-31): KDWP Frequently Asked Questions About Fall 2026 Regulation Changes",
-   "summary": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: • • Several recent regulation changes were approved at the August 27, 2026 Kansas Wildlife and Parks Commission meeting, including adjustments to nonresident waterfowl hunting hours, reopening the fall turkey season, and changes to state park entrance and camping fees. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
+   "id": "kdwp-notice-kdwp-web-fall-2026-faq-ee21f742b0",
+   "date": "2027-01-01",
+   "title": "KDWP notice/season update (page updated 2027-01-01): KDWP Frequently Asked Questions About Fall 2026 Regulation Changes",
+   "summary": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: • • Several recent regulation changes were approved at the August 27, 2026 Kansas Wildlife and Parks Commission meeting, including adjustments to nonresident waterfowl hunting hours, reopening the fall turkey season, and changes to state park entrance and camping fees. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
    "sourceUrl": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/september-2026-faqs",
    "sourceName": "Kansas Department of Wildlife and Parks",
    "status": "kdwp",
@@ -2326,18 +2326,18 @@
    "statusLabel": "KDWP Update",
    "category": "kdwp",
    "severity": "watch",
-   "verifiedAt": "2026-12-31",
+   "verifiedAt": "2027-01-01",
    "freshness": {
-    "fetchedAt": "2026-12-31T16:10:47.444Z",
+    "fetchedAt": "2027-01-01T16:53:44.638Z",
     "stale": false,
-    "note": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
+    "note": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
    }
   },
   {
-   "id": "kdwp-notice-kdwp-web-newsroom-330f8baf53",
-   "date": "2026-12-31",
-   "title": "KDWP notice/season update (page updated 2026-12-31): KDWP Newsroom - Official Notices",
-   "summary": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: Fish and Wildlife Service Approves 2025 Kansas State Wildlife Action Plan 09/03/2026 12:40 p. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
+   "id": "kdwp-notice-kdwp-web-newsroom-98eb4b1a48",
+   "date": "2027-01-01",
+   "title": "KDWP notice/season update (page updated 2027-01-01): KDWP Newsroom - Official Notices",
+   "summary": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: Archived News • Go Outdoors Kansas Licensing System Cybersecurity Incident 12/31/2026 10:47 a. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
    "sourceUrl": "https://www.ksoutdoors.gov/about-kdwp/newsroom",
    "sourceName": "Kansas Department of Wildlife and Parks",
    "status": "kdwp",
@@ -2345,18 +2345,18 @@
    "statusLabel": "KDWP Update",
    "category": "kdwp",
    "severity": "watch",
-   "verifiedAt": "2026-12-31",
+   "verifiedAt": "2027-01-01",
    "freshness": {
-    "fetchedAt": "2026-12-31T16:10:47.928Z",
+    "fetchedAt": "2027-01-01T16:53:44.713Z",
     "stale": false,
-    "note": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
+    "note": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
    }
   },
   {
-   "id": "kdwp-notice-kdwp-web-waterfowl-reports-cc2a174995",
+   "id": "kdwp-notice-kdwp-web-waterfowl-reports-5d817553b8",
    "date": "2026-12-17",
    "title": "KDWP notice/season update (page updated 2026-12-17): KDWP Waterfowl Reports - Seasonal Conditions and Area Closures",
-   "summary": "Official page reported Updated 2026-12-17; snapshot fetched 2026-12-31. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement. Official page excerpt: Reports will be updated as regularly as each week through the waterfowl seasons. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
+   "summary": "Official page reported Updated 2026-12-17; snapshot fetched 2027-01-01. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement. Official page excerpt: Reports will be updated as regularly as each week through the waterfowl seasons. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
    "sourceUrl": "https://www.ksoutdoors.gov/outdoor-activities/hunting-in-kansas/hunting-forecasts/waterfowl-reports",
    "sourceName": "Kansas Department of Wildlife and Parks",
    "status": "kdwp",
@@ -2364,19 +2364,19 @@
    "statusLabel": "KDWP Update",
    "category": "kdwp",
    "severity": "watch",
-   "verifiedAt": "2026-12-31",
+   "verifiedAt": "2027-01-01",
    "freshness": {
-    "fetchedAt": "2026-12-31T16:10:48.262Z",
+    "fetchedAt": "2027-01-01T16:53:44.802Z",
     "contentUpdatedAt": "2026-12-17",
     "stale": false,
-    "note": "Official page reported Updated 2026-12-17; snapshot fetched 2026-12-31. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement."
+    "note": "Official page reported Updated 2026-12-17; snapshot fetched 2027-01-01. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement."
    }
   },
   {
-   "id": "kdwp-notice-kdwp-web-fishing-forecast-a4108ed89f",
-   "date": "2026-12-31",
-   "title": "KDWP notice/season update (page updated 2026-12-31): KDWP Fishing Forecast by Species",
-   "summary": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: Theoretically, an impoundment with a Density Rating of 30 has twice as many high-quality sized fish per acre as an impoundment with a Density Rating of 15. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
+   "id": "kdwp-notice-kdwp-web-fishing-forecast-f882676369",
+   "date": "2027-01-01",
+   "title": "KDWP notice/season update (page updated 2027-01-01): KDWP Fishing Forecast by Species",
+   "summary": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement. Official page excerpt: Theoretically, an impoundment with a Density Rating of 30 has twice as many high-quality sized fish per acre as an impoundment with a Density Rating of 15. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
    "sourceUrl": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/fishing-forecast-by-species",
    "sourceName": "Kansas Department of Wildlife and Parks",
    "status": "kdwp",
@@ -2384,18 +2384,18 @@
    "statusLabel": "KDWP Update",
    "category": "kdwp",
    "severity": "watch",
-   "verifiedAt": "2026-12-31",
+   "verifiedAt": "2027-01-01",
    "freshness": {
-    "fetchedAt": "2026-12-31T16:10:49.002Z",
+    "fetchedAt": "2027-01-01T16:53:44.966Z",
     "stale": false,
-    "note": "Official page snapshot fetched 2026-12-31; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
+    "note": "Official page snapshot fetched 2027-01-01; contentUpdatedAt was not published on the page. Seasonal restrictions and closures can change; verify the official page before enforcement."
    }
   },
   {
-   "id": "kdwp-notice-kdwp-web-fishing-reports-cfc1c51373",
+   "id": "kdwp-notice-kdwp-web-fishing-reports-696390044d",
    "date": "2026-09-16",
    "title": "KDWP notice/season update (page updated 2026-09-16): KDWP Fishing Reports by Reservoir",
-   "summary": "Official page reported Updated 2026-09-16; snapshot fetched 2026-12-31. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement. Official page excerpt: • • Fishing reports last updated 09/16/2026. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
+   "summary": "Official page reported Updated 2026-09-16; snapshot fetched 2027-01-01. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement. Official page excerpt: • • Fishing reports last updated 09/16/2026. This is a page snapshot, not a confirmed live closure feed; the Kansas Migratory Bird Reports page returned HTTP 403 to automation.",
    "sourceUrl": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/fishing-reports-by-reservoir",
    "sourceName": "Kansas Department of Wildlife and Parks",
    "status": "kdwp",
@@ -2403,19 +2403,19 @@
    "statusLabel": "KDWP Update",
    "category": "kdwp",
    "severity": "watch",
-   "verifiedAt": "2026-12-31",
+   "verifiedAt": "2027-01-01",
    "freshness": {
-    "fetchedAt": "2026-12-31T16:10:49.695Z",
+    "fetchedAt": "2027-01-01T16:53:45.054Z",
     "contentUpdatedAt": "2026-09-16",
     "stale": false,
-    "note": "Official page reported Updated 2026-09-16; snapshot fetched 2026-12-31. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement."
+    "note": "Official page reported Updated 2026-09-16; snapshot fetched 2027-01-01. Area conditions, seasons and closures can change; verify the official page or ksoutdoors.gov before enforcement."
    }
   },
   {
-   "id": "ref-caselaw-106-2026-12-24",
-   "date": "2026-12-24",
+   "id": "ref-caselaw-106-2026-12-31",
+   "date": "2026-12-31",
    "title": "Kansas appellate case-law index: 106 decisions (54 Supreme, 52 Appeals)",
-   "summary": "Published Kansas Supreme Court and Court of Appeals metadata is searchable as legal references, prioritizing criminal, traffic, search/seizure, arrest, constitutional and evidence decisions. Recent examples: Sammons v. University of Kansas Hospital Authority (Court of Appeals, 2026-12-24, No. 128738); State v. Ewing (Supreme Court, 2026-12-18, No. 128942); State v. Bradford (Supreme Court, 2026-12-18, No. 129665); Gibson v. State (Court of Appeals, 2026-12-18, No. 128947); Lawson v. Dunseth (Court of Appeals, 2026-12-18, No. 129688). Summary excerpts are official opinion text excerpts, not holdings generated by KSA Lookup. The official decisions page blocks automated access (HTTP 200); updates use the Free Law Project CourtListener mirror feed. Verify subsequent history and controlling status on official Kansas appellate records before relying on any decision.",
+   "summary": "Published Kansas Supreme Court and Court of Appeals metadata is searchable as legal references, prioritizing criminal, traffic, search/seizure, arrest, constitutional and evidence decisions. Recent examples: State v. Dirksen (Supreme Court, 2026-12-31, No. 126324); State v. Clift (Supreme Court, 2026-12-31, No. 128226); State v. Chowning (Court of Appeals, 2026-12-31); State v. Hoag (Court of Appeals, 2026-12-31, No. 129443); Sammons v. University of Kansas Hospital Authority (Court of Appeals, 2026-12-24, No. 128738). Summary excerpts are official opinion text excerpts, not holdings generated by CopHub. The official decisions page blocks automated access (HTTP 200); updates use the Free Law Project CourtListener mirror feed. Verify subsequent history and controlling status on official Kansas appellate records before relying on any decision.",
    "sourceUrl": "https://kscourts.gov/Cases-Decisions/Decisions",
    "sourceName": "Kansas Judicial Branch / CourtListener mirror",
    "status": "reference",
@@ -2423,11 +2423,11 @@
    "statusLabel": "Case Law",
    "category": "case-law",
    "severity": "info",
-   "verifiedAt": "2026-12-31"
+   "verifiedAt": "2027-01-01"
   },
   {
    "id": "ref-index-1646-106-198",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "title": "Legal reference index updated: 1646 references",
    "summary": "198 effective KAR policies, 560 KDWP regulation excerpts and 106 published case metadata entries are searchable under the K.A.R., KDWP, Case Law and Federal filters. These are references, not offense cards.",
    "sourceUrl": "https://rules.ks.gov/",

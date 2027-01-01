@@ -1,26 +1,59 @@
 1:"$Sreact.fragment"
-2:"/KSA-Lookup-Beta/_next/static/chunks/12zzghlqdi8c5.js"
-3:I[39756,["$2"],"default"]
-4:I[37457,["$2"],"default"]
-b:I[97367,["$2"],"OutletBoundary"]
-c:"$Sreact.suspense"
-f:"ViewportBoundary"
-10:I[97367,["$2"],"$f"]
-11:"MetadataBoundary"
-12:I[97367,["$2"],"$11"]
-13:I[27201,["$2"],"IconMark"]
-:HL["/KSA-Lookup-Beta/_next/static/chunks/1et26t4u4e4v5.css","style"]
-6:X
-9:X
-9:C
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
-7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/KSA-Lookup-Beta/_next/static/chunks/1et26t4u4e4v5.css","precedence":"next"}],["$","script","script-0",{"src":"/KSA-Lookup-Beta/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"dark","style":{"backgroundColor":"#0b0f16"},"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{\n  var s=JSON.parse(localStorage.getItem('ksa.settings')||'null');\n  var t=s&&s.theme?s.theme:'dark';\n  var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);\n  document.documentElement.dataset.theme=dark?'dark':'light';\n  if(s&&s.size) document.documentElement.dataset.size=s.size;\n  document.documentElement.style.backgroundColor=dark?'#0b0f16':'#f2f2f7';\n}catch(e){}})();"}}]}],["$","body",null,{"className":"min-h-dvh bg-[#0b0f16] text-slate-100 antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0b0f16"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"KSA Lookup"}],["$","meta","1",{"name":"description","content":"KSA Lookup — Atchison PD offense sheet and Kansas statutes, offline."}],["$","link","2",{"rel":"manifest","href":"./manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"KSA Lookup"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","6",{"rel":"icon","href":"./icons/icon-192.png"}],["$","link","7",{"rel":"apple-touch-icon","href":"./icons/icon-180.png"}],["$","$L13","8",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$6"}},"u":"$@15","b":"Luxiyp_ipbInC1mUoNOeL"}
-d:null
-6:300
-15:true
-6:C
-8:"$undefined"
-5:"$undefined"
-14:"$undefined"
-e:"$undefined"
+3:"/KSA-Lookup-Beta/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+:HL["/KSA-Lookup-Beta/_next/static/chunks/1-ihwr4_j803x.css","style"]
+:HL["/KSA-Lookup-Beta/_next/static/chunks/324a9qgcphdtl.css","style"]
+2:T491,(function(){try{
+  document.documentElement.dataset.navLayout=localStorage.getItem('cophub.beta.nav-layout')==='five'?'five':'four';
+  var s=JSON.parse(localStorage.getItem('ksa.settings')||'null');
+  var t=s&&s.theme?s.theme:'dark';
+  var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  if(s&&s.size) document.documentElement.dataset.size=s.size;
+  document.documentElement.style.backgroundColor=dark?'#0b1220':'#f2f2f7';
+  var syncVp=function(){try{var vv=window.visualViewport;var h=vv?vv.height:window.innerHeight;var top=vv?vv.offsetTop:0;var b=window.innerHeight-h-top;var r=document.documentElement;r.style.setProperty('--app-height',Math.round(Math.max(0,h))+'px');r.style.setProperty('--app-offset-top',Math.round(top)+'px');r.style.setProperty('--app-bottom-offset',Math.round(b)+'px')}catch(e){}};
+  syncVp();window.addEventListener('resize',syncVp);window.addEventListener('orientationchange',syncVp);if(window.visualViewport){window.visualViewport.addEventListener('resize',syncVp);window.visualViewport.addEventListener('scroll',syncVp)}
+}catch(e){}})();7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/KSA-Lookup-Beta/_next/static/chunks/1-ihwr4_j803x.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/KSA-Lookup-Beta/_next/static/chunks/324a9qgcphdtl.css","precedence":"next"}],["$","script","script-0",{"src":"/KSA-Lookup-Beta/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"dark","style":{"backgroundColor":"#0b1220"},"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"min-h-dvh antialiased","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0b1220"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CopHub™ — Your One-Stop Shop for Law Enforcement"}],["$","meta","1",{"name":"description","content":"CopHub™ — Your One-Stop Shop for Law Enforcement. Kansas statutes, regulations, case law, legislative news, citations, Court Calendar and offline tools for law enforcement."}],["$","meta","2",{"name":"application-name","content":"CopHub"}],["$","link","3",{"rel":"manifest","href":"./manifest.webmanifest"}],["$","meta","4",{"name":"keywords","content":"CopHub,Kansas law enforcement,K.S.A.,K.A.R.,statutes,court calendar,citations"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"gasOU9QqXb_EZmIs3PNYp"}
+2c:I[27201,["$3"],"IconMark"]
+e:null
+14:["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}]
+15:["$","meta","6",{"name":"apple-mobile-web-app-title","content":"CopHub"}]
+16:["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]
+17:["$","meta","8",{"property":"og:title","content":"CopHub™ — Your One-Stop Shop for Law Enforcement"}]
+18:["$","meta","9",{"property":"og:description","content":"CopHub™ — Your One-Stop Shop for Law Enforcement. Kansas statutes, regulations, case law, legislative news, citations, Court Calendar and offline tools for law enforcement."}]
+19:["$","meta","10",{"property":"og:url","content":"https://beta.cophub.app/"}]
+1a:["$","meta","11",{"property":"og:site_name","content":"CopHub™"}]
+1b:["$","meta","12",{"property":"og:image","content":"https://beta.cophub.app/icons/cophub-social-card.png"}]
+1c:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+1d:["$","meta","14",{"property":"og:image:height","content":"630"}]
+1e:["$","meta","15",{"property":"og:image:alt","content":"CopHub™ — Your One-Stop Shop for Law Enforcement."}]
+1f:["$","meta","16",{"property":"og:type","content":"website"}]
+20:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","18",{"name":"twitter:title","content":"CopHub™ — Your One-Stop Shop for Law Enforcement"}]
+22:["$","meta","19",{"name":"twitter:description","content":"CopHub™ — Your One-Stop Shop for Law Enforcement. Kansas statutes, regulations, case law, legislative news, citations, Court Calendar and offline tools for law enforcement."}]
+23:["$","meta","20",{"name":"twitter:image","content":"https://beta.cophub.app/icons/cophub-social-card.png"}]
+24:["$","link","21",{"rel":"shortcut icon","href":"./icons/cophub-192.png"}]
+25:["$","link","22",{"rel":"icon","href":"./icons/cophub-icon.svg","type":"image/svg+xml"}]
+26:["$","link","23",{"rel":"icon","href":"./icons/cophub-favicon-32.png","sizes":"32x32","type":"image/png"}]
+27:["$","link","24",{"rel":"icon","href":"./icons/cophub-192.png","sizes":"192x192","type":"image/png"}]
+28:["$","link","25",{"rel":"apple-touch-icon","href":"./icons/cophub-180.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2c","26",{}]
+7:300
+2b:true
+7:C
+9:"$undefined"
+6:"$undefined"
+2a:"$undefined"
+f:"$undefined"

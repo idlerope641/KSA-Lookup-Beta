@@ -76,7 +76,9 @@ self.onmessage = async (event) => {
       }
       latestRequest = Math.max(latestRequest, msg.id ?? 0)
       const out = runQuery(job)
-      if (out) post(out)
+      // If a newer request arrived while this search was executing, never post
+      // the outdated result.
+      if (out && job.id === latestRequest) post(out)
     } catch (err) {
       post({ type: 'search-error', id: msg.id, reason: String(err?.message ?? err) })
     }
